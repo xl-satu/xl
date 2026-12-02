@@ -1,6 +1,18 @@
 {
   "packages": [
     {
+      "name": "XL HOME FWA 5G",
+      "speed": "100 Mbps",
+      "price": 219000,
+      "tag": "FWA 5G",
+      "points": [
+        "Hingga 7 perangkat",
+        "Jaringan 5G + router WiFi 6",
+        "Harga setelah PPN Rp243.090"
+      ],
+      "schemaDesc": "Internet rumah Fixed Wireless 5G 100 Mbps, hingga 7 perangkat, router WiFi 6. Harga belum termasuk PPN."
+    },
+    {
       "name": "XL HOME",
       "speed": "250 Mbps",
       "price": 229000,
@@ -65,10 +77,9 @@
     {
       "slug": "jakarta-pusat",
       "name": "Jakarta Pusat",
-      "other": "jakarta-barat",
-      "title": "Pasang WiFi XL SATU Jakarta Pusat | FWA 5G & Fiber",
-      "desc": "Pasang WiFi XL SATU (XL HOME) di Jakarta Pusat: 44 kelurahan di 8 kecamatan (Menteng, Tanah Abang, Kemayoran, Senen). Mulai Rp229rb/bln. Cek coverage gratis.",
-      "h1": "Pasang WiFi XL SATU di Jakarta Pusat",
+      "title": "Pasang WiFi XL Home Jakarta Pusat (XL SATU) | FWA & Fiber",
+      "desc": "Pasang WiFi XL Home (XL SATU) di Jakarta Pusat: 44 kelurahan di 8 kecamatan (Menteng, Tanah Abang, Kemayoran). Mulai Rp219rb/bln. Cek coverage gratis.",
+      "h1": "Pasang WiFi XL Home (XL SATU) di Jakarta Pusat",
       "lead": "Cari internet rumah yang stabil untuk rumah, kos, atau ruko di Jakarta Pusat? Kami mitra penyalur resmi XL SATU (XL HOME) yang membantu cek coverage di alamat kamu, memilih paket, sampai proses pendaftaran lewat WhatsApp.",
       "about": [
         "Hunian di Jakarta Pusat umumnya padat: permukiman, gang sempit, rumah tapak, kos-kosan, dan ruko di sekitar pusat kota. Karena ketersediaan jaringan berbeda di tiap gang dan tiap jalan, cara paling akurat adalah cek langsung per alamat.",
@@ -100,24 +111,28 @@
       ],
       "faq": [
         [
-          "Apakah XL SATU tersedia di semua wilayah Jakarta Pusat?",
-          "Ketersediaan mengikuti alamat pemasangan. Kirim alamat lengkap lewat WhatsApp atau form cek coverage, lalu tim kami memeriksa apakah Fiber atau FWA 5G tersedia di lokasi kamu."
+          "Apakah XL Home bisa dipasang di Menteng, Tanah Abang, atau Kemayoran?",
+          "Bisa dicek. Jaringan di Jakarta Pusat berbeda dari satu gang ke gang lain, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Tim kami memastikan apakah Fiber atau FWA 5G yang tersedia."
         ],
         [
-          "Berapa lama pemasangan di Jakarta Pusat?",
-          "Paket FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan tersedia. Untuk Fiber, jadwal ditentukan setelah coverage terkonfirmasi dan jadwal teknisi tersedia."
+          "Saya ngekos di Jakarta Pusat, perlu izin pemilik?",
+          "Perlu. Pemasangan melibatkan perangkat dan kabel di bangunan, jadi minta persetujuan pemilik atau pengelola kos dulu. Untuk ruko, hal yang sama berlaku."
         ],
         [
-          "Apakah bisa pasang di apartemen atau rusun?",
-          "Mohon maaf, saat ini kami belum melayani pemasangan di apartemen dan rusun. Untuk rumah tinggal, kos, dan ruko, kirim alamat lengkap supaya kami cek ketersediaannya."
+          "Apakah bisa pasang di apartemen atau rusun di Kemayoran dan sekitarnya?",
+          "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan saja lewat WhatsApp."
         ],
         [
-          "Apa saja syarat pendaftaran?",
-          "Lokasi terjangkau jaringan XL SATU, KTP/SIM/Paspor/KITAS, serta nomor kontak dan email yang valid."
+          "Gang sempit dan rumah rapat, apa FWA 5G bisa jadi solusi?",
+          "Bisa, selama sinyal 5G di lokasimu memadai. FWA tidak perlu tarik kabel ke dalam gang, jadi sering lebih cepat terpasang."
         ],
         [
-          "Apakah harga di halaman ini sudah termasuk PPN?",
-          "Belum. Harga adalah harga dasar per bulan belum termasuk PPN. Promo dan harga dapat berubah, jadi konfirmasi dulu lewat WhatsApp."
+          "Berapa lama proses pemasangan di Jakarta Pusat?",
+          "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan ada. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+        ],
+        [
+          "Dokumen apa yang disiapkan, dan apakah harganya sudah termasuk PPN?",
+          "Siapkan KTP/SIM/Paspor/KITAS, nomor kontak, dan email aktif. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
         ]
       ],
       "kelurahan": {
@@ -182,15 +197,15 @@
           "Tanah Tinggi"
         ]
       },
-      "confirmed": []
+      "confirmed": [],
+      "lastmod": "2026-12-02"
     },
     {
       "slug": "jakarta-barat",
       "name": "Jakarta Barat",
-      "other": "jakarta-pusat",
-      "title": "Pasang WiFi XL SATU Jakarta Barat | FWA 5G & Fiber",
-      "desc": "Pasang WiFi XL SATU (XL HOME) di Jakarta Barat: 56 kelurahan di 8 kecamatan (Kebon Jeruk, Kembangan, Cengkareng, Grogol). Mulai Rp229rb/bln. Cek coverage gratis.",
-      "h1": "Pasang WiFi XL SATU di Jakarta Barat",
+      "title": "Pasang WiFi XL Home Jakarta Barat (XL SATU) | FWA & Fiber",
+      "desc": "Pasang WiFi XL Home (XL SATU) di Jakarta Barat: 56 kelurahan di 8 kecamatan (Kebon Jeruk, Kembangan, Cengkareng, Grogol). Mulai Rp219rb/bln. Cek gratis.",
+      "h1": "Pasang WiFi XL Home (XL SATU) di Jakarta Barat",
       "lead": "Tinggal di perumahan, kos, atau punya ruko di Jakarta Barat dan butuh WiFi yang stabil? Kami mitra penyalur resmi XL SATU (XL HOME) yang membantu cek coverage alamatmu, memilih paket yang pas, dan mengurus pendaftaran lewat WhatsApp.",
       "about": [
         "Jakarta Barat punya campuran perumahan, cluster, kos-kosan, ruko, dan kawasan padat penduduk, dari Kebon Jeruk dan Kembangan sampai Cengkareng dan Tambora. Ketersediaan jaringan bisa berbeda di tiap kompleks dan jalan, jadi pengecekan per alamat paling akurat.",
@@ -222,28 +237,28 @@
       ],
       "faq": [
         [
-          "Apakah XL SATU tersedia di semua wilayah Jakarta Barat?",
-          "Ketersediaan mengikuti alamat pemasangan. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu tim kami memeriksa apakah Fiber atau FWA 5G tersedia di tempatmu."
+          "Apakah XL Home tersedia di Kebon Jeruk, Kembangan, Cengkareng, dan Kalideres?",
+          "Ketersediaan mengikuti alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu tim kami cek apakah Fiber atau FWA 5G tersedia di tempatmu."
         ],
         [
-          "Bisa pasang di perumahan atau cluster?",
-          "Bisa dicek. Beberapa cluster punya aturan pengelola untuk instalasi, jadi sebutkan nama perumahan dan blok saat menghubungi kami."
+          "Bisa pasang di perumahan atau cluster di Jakarta Barat?",
+          "Bisa dicek. Sebagian cluster punya aturan pengelola untuk instalasi, jadi sebutkan nama perumahan dan blok saat menghubungi kami."
         ],
         [
           "Apakah bisa pasang di apartemen atau rusun?",
-          "Mohon maaf, saat ini kami belum melayani pemasangan di apartemen dan rusun. Untuk rumah tinggal, kos, dan ruko, kirim alamat lengkap supaya kami cek ketersediaannya."
+          "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko di Jakarta Barat."
         ],
         [
-          "Mana yang lebih cocok, Fiber atau FWA 5G?",
-          "Fiber cocok untuk koneksi kabel yang stabil dan banyak perangkat. FWA 5G cocok kalau ingin cepat terpasang tanpa tarik kabel dan sinyal 5G di lokasimu mendukung."
+          "Mana yang lebih cocok untuk rumah saya, Fiber atau FWA 5G?",
+          "Fiber cocok untuk koneksi kabel yang stabil dengan banyak perangkat. FWA 5G cocok kalau ingin cepat terpasang tanpa tarik kabel dan sinyal 5G di lokasimu mendukung. Perbandingan lengkap ada di artikel blog kami."
         ],
         [
-          "Apa saja syarat pendaftaran?",
-          "Lokasi terjangkau jaringan XL SATU, KTP/SIM/Paspor/KITAS, serta nomor kontak dan email yang valid."
+          "Berapa Mbps yang cukup untuk keluarga di Jakarta Barat?",
+          "Untuk 4-6 perangkat dengan streaming dan belajar online, paket 100 Mbps biasanya cukup. Rumah dengan banyak perangkat, CCTV, atau kerja dari rumah sebaiknya mulai dari 250-300 Mbps."
         ],
         [
-          "Apakah harga di halaman ini sudah termasuk PPN?",
-          "Belum. Harga adalah harga dasar per bulan belum termasuk PPN. Promo dan harga dapat berubah, jadi konfirmasi dulu lewat WhatsApp."
+          "Dokumen apa yang disiapkan, dan apakah harganya sudah termasuk PPN?",
+          "Siapkan KTP/SIM/Paspor/KITAS, nomor kontak, dan email aktif. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
         ]
       ],
       "kelurahan": {
@@ -318,6 +333,420 @@
           "Meruya Selatan",
           "Meruya Utara",
           "Srengseng"
+        ]
+      },
+      "confirmed": [],
+      "lastmod": "2026-12-02"
+    },
+    {
+      "slug": "jakarta-selatan",
+      "name": "Jakarta Selatan",
+      "lastmod": "2026-12-02",
+      "title": "Pasang WiFi XL Home Jakarta Selatan (XL SATU) | FWA & Fiber",
+      "desc": "Pasang WiFi XL Home (XL SATU) di Jakarta Selatan: 65 kelurahan di 10 kecamatan (Tebet, Cilandak, Pasar Minggu, Jagakarsa). Mulai Rp219rb/bln. Cek gratis.",
+      "h1": "Pasang WiFi XL Home (XL SATU) di Jakarta Selatan",
+      "lead": "Tinggal di rumah tapak, perumahan, kos, atau punya ruko di Jakarta Selatan dan butuh internet rumah yang stabil? Kami mitra penyalur resmi XL SATU (XL HOME) yang membantu cek coverage alamatmu, memilih paket, sampai mengurus pendaftaran lewat WhatsApp.",
+      "about": [
+        "Jakarta Selatan punya karakter yang sangat beragam: rumah tapak di Kebayoran Baru dan Tebet, perumahan di Cilandak, Pesanggrahan, dan Jagakarsa, kawasan padat di Pasar Minggu dan Pancoran, serta pusat perkantoran di Kuningan dan Setiabudi. Karena jenis bangunan dan jaringan berbeda di tiap blok, pengecekan per alamat paling akurat.",
+        "Banyak kawasan di Jakarta Selatan juga dihuni gedung apartemen, yang belum kami layani. Kalau tempat tinggalmu rumah tapak, kos, atau ruko, kirim alamat lengkapnya dan kami cek apakah Fiber atau FWA 5G tersedia."
+      ],
+      "districts": [
+        "Kebayoran Baru",
+        "Kebayoran Lama",
+        "Pesanggrahan",
+        "Cilandak",
+        "Pasar Minggu",
+        "Jagakarsa",
+        "Mampang Prapatan",
+        "Pancoran",
+        "Tebet",
+        "Setiabudi"
+      ],
+      "fits": [
+        {
+          "t": "Rumah tapak & perumahan",
+          "d": "Sebutkan nama jalan atau perumahan beserta blok. Kami cek jaringan di titik tersebut dan info aturan pengelola bila ada."
+        },
+        {
+          "t": "Kos mahasiswa & pekerja",
+          "d": "Untuk kos di sekitar kampus atau kantor, pastikan pemilik mengizinkan pemasangan. Paket yang dibagi beberapa penghuni sebaiknya mulai dari 250 Mbps."
+        },
+        {
+          "t": "Kerja dari rumah & usaha kecil",
+          "d": "Butuh upload file besar, video meeting, atau kasir online? Tanyakan paket 300 Mbps ke atas, atau XL SATU BIZ untuk kebutuhan usaha."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah XL Home tersedia di Tebet, Cilandak, Pasar Minggu, atau Jagakarsa?",
+          "Ketersediaan mengikuti alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu tim kami cek apakah Fiber atau FWA 5G tersedia di lokasimu."
+        ],
+        [
+          "Saya tinggal di perumahan di Jakarta Selatan, perlu izin pengelola?",
+          "Sebagian perumahan punya aturan sendiri untuk instalasi. Sebutkan nama perumahan dan blok supaya kami bisa bantu cek sebelum jadwal teknisi ditentukan."
+        ],
+        [
+          "Apakah bisa pasang di apartemen di Kuningan atau Setiabudi?",
+          "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan lewat WhatsApp."
+        ],
+        [
+          "Berapa lama pemasangan di Jakarta Selatan?",
+          "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan tersedia. Untuk Fiber, jadwal ditentukan setelah coverage terkonfirmasi dan teknisi tersedia."
+        ],
+        [
+          "Paket mana yang cocok untuk kos dengan banyak penghuni?",
+          "Semakin banyak perangkat, semakin besar kecepatan yang disarankan. Paket 250 Mbps (hingga 10 perangkat) atau 300 Mbps (hingga 12 perangkat) lebih aman daripada 100 Mbps untuk pemakaian bersama."
+        ],
+        [
+          "Dokumen apa yang disiapkan, dan apakah harga sudah termasuk PPN?",
+          "Siapkan KTP/SIM/Paspor/KITAS, nomor kontak, dan email aktif. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+        ]
+      ],
+      "kelurahan": {
+        "Kebayoran Baru": [
+          "Selong",
+          "Gunung",
+          "Kramat Pela",
+          "Gandaria Utara",
+          "Cipete Utara",
+          "Melawai",
+          "Petogogan",
+          "Rawa Barat",
+          "Senayan",
+          "Pulo"
+        ],
+        "Kebayoran Lama": [
+          "Kebayoran Lama Utara",
+          "Kebayoran Lama Selatan",
+          "Pondok Pinang",
+          "Cipulir",
+          "Grogol Utara",
+          "Grogol Selatan"
+        ],
+        "Pesanggrahan": [
+          "Bintaro",
+          "Pesanggrahan",
+          "Petukangan Utara",
+          "Petukangan Selatan",
+          "Ulujami"
+        ],
+        "Cilandak": [
+          "Cilandak Barat",
+          "Lebak Bulus",
+          "Pondok Labu",
+          "Gandaria Selatan",
+          "Cipete Selatan"
+        ],
+        "Pasar Minggu": [
+          "Pasar Minggu",
+          "Jati Padang",
+          "Cilandak Timur",
+          "Ragunan",
+          "Pejaten Barat",
+          "Pejaten Timur",
+          "Kebagusan"
+        ],
+        "Jagakarsa": [
+          "Jagakarsa",
+          "Ciganjur",
+          "Cipedak",
+          "Srengseng Sawah",
+          "Lenteng Agung",
+          "Tanjung Barat"
+        ],
+        "Mampang Prapatan": [
+          "Mampang Prapatan",
+          "Tegal Parang",
+          "Kuningan Barat",
+          "Pela Mampang",
+          "Bangka"
+        ],
+        "Pancoran": [
+          "Pancoran",
+          "Kalibata",
+          "Rawa Jati",
+          "Duren Tiga",
+          "Cikoko",
+          "Pengadegan"
+        ],
+        "Tebet": [
+          "Tebet Barat",
+          "Tebet Timur",
+          "Kebon Baru",
+          "Bukit Duri",
+          "Manggarai",
+          "Manggarai Selatan",
+          "Menteng Dalam"
+        ],
+        "Setiabudi": [
+          "Setiabudi",
+          "Karet Semanggi",
+          "Karet Kuningan",
+          "Karet",
+          "Kuningan Timur",
+          "Menteng Atas",
+          "Pasar Manggis",
+          "Guntur"
+        ]
+      },
+      "confirmed": []
+    },
+    {
+      "slug": "jakarta-timur",
+      "name": "Jakarta Timur",
+      "lastmod": "2026-12-02",
+      "title": "Pasang WiFi XL Home Jakarta Timur (XL SATU) | FWA & Fiber",
+      "desc": "Pasang WiFi XL Home (XL SATU) di Jakarta Timur: 65 kelurahan di 10 kecamatan (Duren Sawit, Cakung, Jatinegara, Cibubur). Mulai Rp219rb/bln. Cek gratis.",
+      "h1": "Pasang WiFi XL Home (XL SATU) di Jakarta Timur",
+      "lead": "Cari WiFi rumah untuk perumahan, kontrakan, kos, atau ruko di Jakarta Timur? Kami mitra penyalur resmi XL SATU (XL HOME) yang membantu cek coverage di alamatmu, memilih paket yang pas, dan mengurus pendaftaran lewat WhatsApp.",
+      "about": [
+        "Jakarta Timur adalah wilayah terluas di DKI Jakarta, dengan perumahan dan cluster di Cibubur, Cipayung, dan Duren Sawit, permukiman padat di Jatinegara dan Kramat Jati, serta kawasan hunian pekerja di sekitar Cakung dan Pulo Gadung. Jarak antarwilayah yang jauh membuat ketersediaan jaringan sangat bervariasi, jadi cek per alamat adalah cara paling akurat.",
+        "Untuk hunian yang tersebar atau di lokasi yang kabelnya belum menjangkau, paket FWA 5G dengan router WiFi 6 bisa jadi alternatif tanpa tarik kabel, selama sinyal 5G di lokasimu mendukung."
+      ],
+      "districts": [
+        "Pasar Rebo",
+        "Ciracas",
+        "Cipayung",
+        "Makasar",
+        "Kramat Jati",
+        "Jatinegara",
+        "Duren Sawit",
+        "Cakung",
+        "Pulo Gadung",
+        "Matraman"
+      ],
+      "fits": [
+        {
+          "t": "Perumahan & cluster",
+          "d": "Kirim nama perumahan dan blok. Kami cek jaringan di alamatmu dan aturan pengelola bila ada."
+        },
+        {
+          "t": "Kontrakan & kos",
+          "d": "Kalau menyewa, pastikan pemilik mengizinkan pemasangan perangkat. Kami bantu jelaskan apa saja yang perlu disiapkan."
+        },
+        {
+          "t": "Keluarga besar & belajar online",
+          "d": "Banyak penghuni dalam satu rumah? Mulai dari 250 Mbps agar streaming, sekolah online, dan gaming tidak saling bersaing."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah XL Home tersedia di Cibubur, Duren Sawit, Cakung, atau Jatinegara?",
+          "Ketersediaan mengikuti alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu tim kami cek apakah Fiber atau FWA 5G tersedia di tempatmu."
+        ],
+        [
+          "Rumah saya di cluster atau perumahan Jakarta Timur, apakah perlu izin?",
+          "Bisa jadi, tergantung aturan pengelola. Sebutkan nama perumahan dan blok saat menghubungi kami agar pengecekan lebih cepat."
+        ],
+        [
+          "Apakah bisa pasang di rusun atau apartemen?",
+          "Saat ini belum. Kami melayani rumah tinggal, kontrakan, kos, dan ruko. Kirim alamatmu jika ragu, kami bantu pastikan."
+        ],
+        [
+          "Lokasi saya jauh dari jalan besar, apakah masih bisa dipasang?",
+          "Bisa dicek. Kalau Fiber belum menjangkau, FWA 5G bisa jadi alternatif selama sinyal 5G di lokasimu memadai. Kirim titik lokasi supaya pengecekan akurat."
+        ],
+        [
+          "Berapa lama pemasangan di Jakarta Timur?",
+          "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi."
+        ],
+        [
+          "Dokumen apa yang disiapkan, dan apakah harga sudah termasuk PPN?",
+          "Siapkan KTP/SIM/Paspor/KITAS, nomor kontak, dan email aktif. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+        ]
+      ],
+      "kelurahan": {
+        "Pasar Rebo": [
+          "Pekayon",
+          "Kalisari",
+          "Baru",
+          "Cijantung",
+          "Gedong"
+        ],
+        "Ciracas": [
+          "Ciracas",
+          "Cibubur",
+          "Kelapa Dua Wetan",
+          "Susukan",
+          "Rambutan"
+        ],
+        "Cipayung": [
+          "Cipayung",
+          "Ceger",
+          "Setu",
+          "Bambu Apus",
+          "Lubang Buaya",
+          "Munjul",
+          "Pondok Ranggon",
+          "Cilangkap"
+        ],
+        "Makasar": [
+          "Makasar",
+          "Pinang Ranti",
+          "Kebon Pala",
+          "Halim Perdana Kusuma",
+          "Cipinang Melayu"
+        ],
+        "Kramat Jati": [
+          "Kramat Jati",
+          "Batu Ampar",
+          "Balekambang",
+          "Dukuh",
+          "Cawang",
+          "Cililitan",
+          "Tengah"
+        ],
+        "Jatinegara": [
+          "Cipinang Cempedak",
+          "Cipinang Besar Selatan",
+          "Cipinang Besar Utara",
+          "Rawa Bunga",
+          "Bidara Cina",
+          "Kampung Melayu",
+          "Cipinang Muara",
+          "Bali Mester"
+        ],
+        "Duren Sawit": [
+          "Duren Sawit",
+          "Klender",
+          "Malaka Jaya",
+          "Malaka Sari",
+          "Pondok Bambu",
+          "Pondok Kelapa",
+          "Pondok Kopi"
+        ],
+        "Cakung": [
+          "Cakung Barat",
+          "Cakung Timur",
+          "Jatinegara",
+          "Penggilingan",
+          "Pulogebang",
+          "Rawa Terate",
+          "Ujung Menteng"
+        ],
+        "Pulo Gadung": [
+          "Pulo Gadung",
+          "Cipinang",
+          "Kayu Putih",
+          "Jatinegara Kaum",
+          "Jati",
+          "Pisangan Timur",
+          "Rawamangun"
+        ],
+        "Matraman": [
+          "Utan Kayu Utara",
+          "Utan Kayu Selatan",
+          "Kayu Manis",
+          "Pal Meriam",
+          "Kebon Manggis",
+          "Pisangan Baru"
+        ]
+      },
+      "confirmed": []
+    },
+    {
+      "slug": "jakarta-utara",
+      "name": "Jakarta Utara",
+      "lastmod": "2026-12-02",
+      "title": "Pasang WiFi XL Home Jakarta Utara (XL SATU) | FWA & Fiber",
+      "desc": "Pasang WiFi XL Home (XL SATU) di Jakarta Utara: 31 kelurahan di 6 kecamatan (Kelapa Gading, Penjaringan, Tanjung Priok, Koja). Mulai Rp219rb/bln. Cek gratis.",
+      "h1": "Pasang WiFi XL Home (XL SATU) di Jakarta Utara",
+      "lead": "Butuh internet rumah untuk perumahan, ruko, atau kos di Jakarta Utara? Kami mitra penyalur resmi XL SATU (XL HOME) yang membantu cek coverage alamatmu, memilih paket, dan mengurus pendaftaran lewat WhatsApp.",
+      "about": [
+        "Jakarta Utara memadukan perumahan dan ruko di Kelapa Gading dan Pluit, kawasan padat di Tanjung Priok dan Koja, hingga permukiman di Cilincing dan Penjaringan. Karena karakter tiap kecamatan berbeda, ketersediaan jaringan paling akurat dicek langsung per alamat.",
+        "Untuk ruko dan usaha rumahan di kawasan ramai, pertimbangkan paket 300 Mbps ke atas atau XL SATU BIZ. Untuk rumah yang ingin cepat terpasang tanpa tarik kabel, FWA 5G dengan router WiFi 6 bisa dicek lebih dulu."
+      ],
+      "districts": [
+        "Penjaringan",
+        "Pademangan",
+        "Tanjung Priok",
+        "Koja",
+        "Kelapa Gading",
+        "Cilincing"
+      ],
+      "fits": [
+        {
+          "t": "Perumahan & ruko",
+          "d": "Kirim nama perumahan atau alamat ruko beserta nomor. Kami cek jaringan dan info aturan pengelola bila ada."
+        },
+        {
+          "t": "Rumah di kawasan padat",
+          "d": "Di gang yang sempit, FWA 5G bisa menghindari tarik kabel panjang, selama sinyal 5G di lokasimu memadai."
+        },
+        {
+          "t": "Usaha rumahan & toko online",
+          "d": "Sering upload foto produk, video meeting, atau pakai kasir online? Tanyakan paket 300 Mbps hingga 1 Gbps atau XL SATU BIZ."
+        }
+      ],
+      "faq": [
+        [
+          "Apakah XL Home tersedia di Kelapa Gading, Pluit, Tanjung Priok, atau Cilincing?",
+          "Ketersediaan mengikuti alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu tim kami cek apakah Fiber atau FWA 5G tersedia di tempatmu."
+        ],
+        [
+          "Bisa pasang di ruko atau toko di Jakarta Utara?",
+          "Bisa dicek. Untuk ruko, sebutkan alamat dan kebutuhanmu. Kalau butuh koneksi untuk usaha, tanyakan juga paket XL SATU BIZ."
+        ],
+        [
+          "Apakah bisa pasang di rusun atau apartemen?",
+          "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan lewat WhatsApp."
+        ],
+        [
+          "Rumah saya di gang padat, mana yang lebih masuk akal, Fiber atau FWA 5G?",
+          "Keduanya bisa dicek. Fiber menawarkan koneksi kabel yang stabil, sedangkan FWA 5G lebih cepat terpasang dan tidak perlu tarik kabel. Pilihan akhir mengikuti hasil cek di alamatmu."
+        ],
+        [
+          "Berapa lama pemasangan di Jakarta Utara?",
+          "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi."
+        ],
+        [
+          "Dokumen apa yang disiapkan, dan apakah harga sudah termasuk PPN?",
+          "Siapkan KTP/SIM/Paspor/KITAS, nomor kontak, dan email aktif. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+        ]
+      ],
+      "kelurahan": {
+        "Penjaringan": [
+          "Penjaringan",
+          "Pluit",
+          "Pejagalan",
+          "Kapuk Muara",
+          "Kamal Muara"
+        ],
+        "Pademangan": [
+          "Pademangan Barat",
+          "Pademangan Timur",
+          "Ancol"
+        ],
+        "Tanjung Priok": [
+          "Tanjung Priok",
+          "Sunter Agung",
+          "Sunter Jaya",
+          "Papanggo",
+          "Warakas",
+          "Sungai Bambu",
+          "Kebon Bawang"
+        ],
+        "Koja": [
+          "Koja",
+          "Tugu Utara",
+          "Tugu Selatan",
+          "Rawa Badak Utara",
+          "Rawa Badak Selatan",
+          "Lagoa"
+        ],
+        "Kelapa Gading": [
+          "Kelapa Gading Barat",
+          "Kelapa Gading Timur",
+          "Pegangsaan Dua"
+        ],
+        "Cilincing": [
+          "Cilincing",
+          "Semper Barat",
+          "Semper Timur",
+          "Sukapura",
+          "Rorotan",
+          "Marunda",
+          "Kalibaru"
         ]
       },
       "confirmed": []

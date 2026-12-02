@@ -174,7 +174,7 @@ const waLink = (text) => `https://wa.me/${cfg.wa}?text=${encodeURIComponent(text
 // Ubah index.html -> jalankan build -> halaman area ikut berubah.
 function renderArea(a) {
   const url = `${cfg.siteUrl}/${a.slug}.html`;
-  const other = areaData.areas.find((x) => x.slug === a.other);
+  const siblings = areaData.areas.filter((x) => x.slug !== a.slug);
   const kecs = Object.entries(a.kelurahan);
   const totalKel = kecs.reduce((n, [, v]) => n + v.length, 0);
   const confirmed = new Set(a.confirmed || []);
@@ -235,9 +235,9 @@ function renderArea(a) {
     (m, p1, p2) => `${p1}<a role="menuitem" href="index.html">Beranda</a>\n  ${p2}\n  <a role="menuitem" href="#coverage" onclick="closeNavMenu();goToSection('coverage');return false;">Kelurahan</a>`);
 
   // ---- judul bagian paket ----
-  mustStr('<h1 class="section-title">Pilih Paket Internet XL SATU</h1>', `<h1 class="section-title">${esc(a.h1)}</h1>`);
-  mustStr('<div class="section-sub">Melayani Jakarta Pusat, Jakarta Barat &amp; Jabodetabek. Ketersediaan mengikuti alamat</div>',
-    `<div class="section-sub">Paket internet rumah XL SATU (XL HOME) untuk ${esc(a.name)}. Ketersediaan mengikuti alamat pemasangan</div>`);
+  mustStr('<h1 class="section-title">Pasang WiFi XL Home (XL SATU) di Jakarta &amp; Jabodetabek</h1>', `<h1 class="section-title">${esc(a.h1)}</h1>`);
+  mustStr('<div class="section-sub">Internet rumah FWA 5G &amp; Fiber untuk Jakarta Pusat, Barat, Selatan, Timur &amp; Utara. Ketersediaan mengikuti alamat</div>',
+    `<div class="section-sub">Paket internet rumah XL HOME (XL SATU) untuk ${esc(a.name)}: FWA 5G &amp; Fiber. Ketersediaan mengikuti alamat pemasangan</div>`);
 
   // ---- cakupan kelurahan + FAQ area (menggantikan FAQ beranda) ----
   const waArea = waLink(`Halo, saya tertarik pasang XL SATU (XL HOME) di area ${a.name}. Boleh cek coverage dan info promo?`);
@@ -273,7 +273,7 @@ ${kecCards}
   </div>
   <p class="cov-empty" id="cov-empty" hidden>Kelurahan tidak ditemukan. Kirim alamatmu lewat WhatsApp, kami bantu cek manual.</p>
   ${legend}
-  <p class="cov-cta">Ketuk nama kelurahanmu untuk langsung chat sales di WhatsApp, atau <a href="${waArea}" target="_blank" rel="noopener noreferrer">chat WhatsApp Sales</a> tanpa memilih kelurahan. Mau kirim alamat sekalian? Buka <a href="cek-coverage.html">halaman Cek Coverage</a>.${other ? ` Tinggal di area lain? Lihat juga <a href="${other.slug}.html">pasang WiFi XL SATU di ${esc(other.name)}</a>.` : ''}</p>
+  <p class="cov-cta">Ketuk nama kelurahanmu untuk langsung chat sales di WhatsApp, atau <a href="${waArea}" target="_blank" rel="noopener noreferrer">chat WhatsApp Sales</a> tanpa memilih kelurahan. Mau kirim alamat sekalian? Buka <a href="cek-coverage.html">halaman Cek Coverage</a>.${siblings.length ? ` Tinggal di area lain? Lihat juga ${siblings.map((s) => `<a href="${s.slug}.html">pasang WiFi XL Home di ${esc(s.name)}</a>`).join(', ')}.` : ''}</p>
   </div>
   <script>${covJs}</script>
 
@@ -330,8 +330,8 @@ ${kecCards}
 function renderCek() {
   const root = '';
   const url = `${cfg.siteUrl}/cek-coverage.html`;
-  const title = 'Cek Coverage WiFi XL SATU (XL HOME) Gratis | Jakarta & Jabodetabek';
-  const desc = 'Cek ketersediaan WiFi XL SATU (XL HOME) di alamatmu. Gratis. Chat sales via WhatsApp atau pilih kelurahan di Jakarta Pusat dan Jakarta Barat.';
+  const title = 'Cek Coverage WiFi XL Home (XL SATU) Gratis | Jakarta';
+  const desc = `Cek ketersediaan WiFi XL Home (XL SATU) gratis di alamatmu. Pilih kelurahan di ${areaData.areas.length} wilayah Jakarta atau chat sales via WhatsApp.`;
   const faq = [
     ['Apakah cek coverage dikenakan biaya?', 'Tidak. Cek coverage gratis.'],
     ['Apakah saya harus mengisi form untuk cek coverage?', 'Tidak. Kamu bisa langsung chat sales lewat WhatsApp. Mengirim kelurahan atau titik lokasi bersifat opsional, hanya supaya pengecekan lebih cepat.'],
@@ -353,7 +353,7 @@ function renderCek() {
     .replace(/\{\{areaCards\}\}/g, areaCards)
     .replace(/\{\{faq\}\}/g, faqHtml)
     .replace(/\{\{waGeneral\}\}/g, esc(waText('Halo, saya mau cek apakah XL HOME bisa dipasang di area saya.')))
-    .replace(/\{\{waOther\}\}/g, esc(waText('Halo, saya mau cek XL HOME di area Jabodetabek di luar Jakarta Pusat dan Jakarta Barat. Bisa dibantu?')));
+    .replace(/\{\{waOther\}\}/g, esc(waText('Halo, saya mau cek XL HOME di area Jabodetabek di luar Jakarta. Bisa dibantu?')));
   const nav = vars(navT, root).replace(' class="on"', ''); // Blog tidak aktif di halaman ini
   return head({ title, desc, canonical: url, image: 'images/og-paket.png', type: 'website', extra, root }) +
     nav + vars(body, root) + vars(footT, root) + '</body></html>\n';
@@ -374,8 +374,10 @@ const urls = [{ loc: `${cfg.siteUrl}/blog.html`, mod: posts[0]?.updated || posts
 fs.writeFileSync(P('sitemap-blog.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${u.loc}</loc><lastmod>${u.mod}</lastmod></url>`).join('')}</urlset>`);
 
 // sitemap.xml lengkap: homepage + halaman statis + blog + semua artikel
+const areaSlugs = new Set(areaData.areas.map((a) => `${a.slug}.html`));
 const allUrls = [
-  ...(cfg.staticPages || []).map((s) => ({ loc: `${cfg.siteUrl}/${s.path}`, mod: s.lastmod })),
+  ...(cfg.staticPages || []).filter((s) => !areaSlugs.has(s.path)).map((s) => ({ loc: `${cfg.siteUrl}/${s.path}`, mod: s.lastmod })),
+  ...areaData.areas.map((a) => ({ loc: `${cfg.siteUrl}/${a.slug}.html`, mod: a.lastmod || today })),
   ...urls,
 ];
 fs.writeFileSync(P('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allUrls.map((u) => `<url><loc>${u.loc}</loc><lastmod>${u.mod}</lastmod></url>`).join('\n')}\n</urlset>\n`);

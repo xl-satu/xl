@@ -22,23 +22,15 @@
   "staticPages": [
     {
       "path": "",
-      "lastmod": "2026-11-09"
+      "lastmod": "2026-12-02"
     },
     {
       "path": "cek-coverage.html",
-      "lastmod": "2026-11-14"
+      "lastmod": "2026-12-02"
     },
     {
       "path": "privacy-policy.html",
       "lastmod": "2026-09-30"
-    },
-    {
-      "path": "jakarta-pusat.html",
-      "lastmod": "2026-11-14"
-    },
-    {
-      "path": "jakarta-barat.html",
-      "lastmod": "2026-11-14"
     }
   ],
   "gtagOutbound": "AW-18504855653/ruR-CMOgvbUdEOXg5vdE"
