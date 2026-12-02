@@ -198,7 +198,361 @@
         ]
       },
       "confirmed": [],
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-02",
+      "kecamatan": {
+        "Gambir": {
+          "slug": "gambir",
+          "about": [
+            "Kecamatan Gambir di Jakarta Pusat terdiri dari enam kelurahan: Gambir, Cideng, Petojo Utara, Petojo Selatan, Duri Pulo, dan Kebon Kelapa. Kawasannya campuran. Sekitar Monas dan Stasiun Gambir didominasi perkantoran dan fasilitas pemerintahan, sedangkan Cideng, Petojo, dan Duri Pulo banyak berisi permukiman padat dengan rumah rapat, kos, dan ruko kecil.",
+            "Di permukiman padat seperti Petojo atau Duri Pulo, jalur kabel kadang sulit karena gang sempit. Karena itu pengecekan dilakukan per alamat: kalau jalur Fiber memungkinkan, kami tawarkan Fiber. Kalau tidak, paket FWA 5G bisa jadi alternatif tanpa tarik kabel panjang, selama sinyal 5G di rumahmu memadai.",
+            "Kamu cukup kirim alamat atau titik lokasi lewat WhatsApp, tanpa mengisi form. Kami kabari paket yang tersedia dan jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Rumah di gang sempit (Petojo, Duri Pulo)",
+              "d": "Sebutkan patokan seperti nama gang atau warung terdekat supaya pengecekan lebih akurat. FWA 5G sering lebih cepat terpasang karena tidak perlu tarik kabel panjang."
+            },
+            {
+              "t": "Ruko dan kantor kecil (sekitar Gambir dan Kebon Kelapa)",
+              "d": "Pastikan pemilik atau pengelola bangunan mengizinkan pemasangan perangkat. Kami melayani rumah tinggal, kos, dan ruko."
+            },
+            {
+              "t": "Kos-kosan di Cideng",
+              "d": "Minta persetujuan pemilik kos lebih dulu. Satu paket bisa dipakai bersama penghuni, asal jumlah perangkat masih dalam batas paket yang dipilih."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Cideng, Petojo, atau Duri Pulo?",
+              "Bisa dicek. Ketersediaan berbeda di tiap gang, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia di alamatmu."
+            ],
+            [
+              "Saya kerja dekat Stasiun Gambir atau Monas. Bisa pasang di ruko atau kantor kecil?",
+              "Ruko dan kantor kecil bisa diajukan selama pengelola bangunan mengizinkan. Untuk gedung perkantoran bertingkat, tanyakan dulu ke pengelola gedung karena aturan instalasi tiap gedung berbeda."
+            ],
+            [
+              "Rumah saya di gang sempit di Petojo. Lebih cocok Fiber atau FWA 5G?",
+              "Tergantung hasil cek alamat. Bila jalur kabel sulit, FWA 5G bisa jadi pilihan karena tidak perlu tarik kabel ke dalam gang, selama sinyal 5G di lokasimu memadai."
+            ],
+            [
+              "Berapa lama pemasangan di Gambir?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Gambir, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Sawah Besar": {
+          "slug": "sawah-besar",
+          "about": [
+            "Kecamatan Sawah Besar punya lima kelurahan: Pasar Baru, Karang Anyar, Kartini, Gunung Sahari Utara, dan Mangga Dua Selatan. Kawasan ini identik dengan perdagangan. Pasar Baru dan Mangga Dua dipenuhi toko dan ruko, sementara Karang Anyar, Kartini, dan Gunung Sahari Utara banyak berisi rumah tinggal dan rumah-toko.",
+            "Untuk pemilik ruko dan rumah-toko, internet rumah XL Home bisa dipakai untuk kasir, CCTV, dan mengurus toko online. Pastikan jumlah perangkat yang tersambung masih dalam batas paket, karena batasnya berbeda di tiap paket. Untuk usaha dengan trafik besar, konsultasikan dulu kebutuhanmu supaya paket yang dipilih sesuai.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp. Kami cek apakah Fiber atau FWA 5G tersedia di alamat tokomu atau rumahmu."
+          ],
+          "tips": [
+            {
+              "t": "Ruko di Pasar Baru dan Mangga Dua Selatan",
+              "d": "Pastikan pemilik atau pengelola ruko mengizinkan pemasangan, dan sebutkan lantai berapa perangkat akan diletakkan."
+            },
+            {
+              "t": "Rumah-toko bertingkat",
+              "d": "Sebutkan jumlah lantai saat chat. Posisi router memengaruhi jangkauan WiFi, jadi letakkan di titik yang mudah menjangkau ruang yang paling sering dipakai."
+            },
+            {
+              "t": "Hunian di Karang Anyar dan Kartini",
+              "d": "Sebutkan patokan alamat seperti nama gang atau toko terdekat supaya pengecekan lebih cepat."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di ruko kawasan Pasar Baru atau Mangga Dua?",
+              "Bisa dicek per alamat, selama pengelola atau pemilik ruko mengizinkan. Kirim alamat lengkap lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Apakah paket rumahan cukup untuk kasir, CCTV, dan toko online?",
+              "Untuk usaha kecil biasanya cukup, asal jumlah perangkat masih dalam batas paket. Untuk kebutuhan lebih besar, ceritakan pemakaianmu lewat WhatsApp supaya kami bantu pilih paket yang pas."
+            ],
+            [
+              "Apakah bisa pasang di apartemen sekitar Mangga Dua?",
+              "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan saja lewat WhatsApp."
+            ],
+            [
+              "Berapa lama pemasangan di Sawah Besar?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Sawah Besar, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Kemayoran": {
+          "slug": "kemayoran",
+          "about": [
+            "Kemayoran adalah kecamatan dengan kelurahan terbanyak di Jakarta Pusat: Kemayoran, Kebon Kosong, Cempaka Baru, Harapan Mulya, Sumur Batu, Serdang, Utan Panjang, dan Gunung Sahari Selatan. Namanya dikenal dari kawasan bekas Bandara Kemayoran dan area JIExpo, tetapi di sekitarnya banyak permukiman, rumah tapak, kos, dan ruko.",
+            "Karena wilayahnya luas dan jenis bangunannya beragam, ketersediaan jaringan bisa berbeda antar kelurahan, bahkan antar jalan. Kami cek per alamat. Kalau jalur Fiber belum memungkinkan, FWA 5G bisa jadi alternatif selama sinyal 5G di lokasimu memadai.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp, lalu kami kabari paket yang tersedia dan jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Permukiman di Sumur Batu, Serdang, dan Utan Panjang",
+              "d": "Sebutkan patokan seperti nama gang, musala, atau warung terdekat supaya pengecekan akurat."
+            },
+            {
+              "t": "Ruko di sekitar Kemayoran dan Gunung Sahari Selatan",
+              "d": "Pastikan pengelola atau pemilik ruko mengizinkan pemasangan perangkat."
+            },
+            {
+              "t": "Kos dan rumah kontrakan",
+              "d": "Minta persetujuan pemilik lebih dulu. Siapkan KTP, SIM, atau paspor penyewa yang akan jadi pemilik langganan."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Sumur Batu, Serdang, atau Utan Panjang?",
+              "Bisa dicek. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia di alamatmu."
+            ],
+            [
+              "Apakah bisa pasang di apartemen atau rusun di Kemayoran?",
+              "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan saja lewat WhatsApp."
+            ],
+            [
+              "Saya tinggal dekat kawasan JIExpo. Apakah alamat saya bisa dicek?",
+              "Bisa. Jaringan dicek per alamat, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp untuk mengetahui paket yang tersedia."
+            ],
+            [
+              "Berapa lama pemasangan di Kemayoran?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Kemayoran, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Senen": {
+          "slug": "senen",
+          "about": [
+            "Kecamatan Senen mencakup enam kelurahan: Senen, Kenari, Paseban, Kramat, Kwitang, dan Bungur. Kawasan Pasar Senen dan Stasiun Pasar Senen ramai dengan perdagangan, sementara Kenari, Paseban, dan Kramat dekat kawasan Salemba dan banyak diisi kos-kosan dan rumah kontrakan.",
+            "Penghuni kos dan pekerja yang sering pindah tempat biasanya butuh pemasangan yang cepat. FWA 5G bisa jadi pilihan karena tidak perlu tarik kabel panjang, selama sinyal 5G di lokasimu memadai. Kalau jalur Fiber tersedia di alamatmu, kami juga tawarkan Fiber.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp. Kami cek per alamat, lalu kabari paket dan jadwalnya."
+          ],
+          "tips": [
+            {
+              "t": "Kos-kosan di Kenari, Paseban, dan Kramat",
+              "d": "Minta persetujuan pemilik atau pengelola kos lebih dulu, dan pastikan penghuni yang mendaftar membawa identitas yang masih berlaku."
+            },
+            {
+              "t": "Ruko di sekitar Pasar Senen dan Kwitang",
+              "d": "Pastikan pemilik ruko mengizinkan pemasangan, dan sebutkan lantai tempat perangkat akan diletakkan."
+            },
+            {
+              "t": "Rumah di Bungur dan Kwitang",
+              "d": "Sebutkan patokan alamat seperti nama gang atau toko terdekat supaya pengecekan lebih cepat."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di kos-kosan Kenari, Paseban, atau Kramat?",
+              "Bisa dicek per alamat, dan perlu izin pemilik atau pengelola kos. Kirim alamat lengkap lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Apakah bisa dipasang di ruko sekitar Pasar Senen?",
+              "Bisa diajukan selama pemilik atau pengelola ruko mengizinkan. Kirim alamat lengkap lewat WhatsApp untuk pengecekan."
+            ],
+            [
+              "Saya sering pindah kos. Apakah langganan bisa dibawa pindah?",
+              "Pemindahan alamat bergantung pada ketersediaan jaringan di alamat baru. Tanyakan lewat WhatsApp sebelum pindah supaya kami bantu cek alamat barunya."
+            ],
+            [
+              "Berapa lama pemasangan di Senen?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Senen, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Cempaka Putih": {
+          "slug": "cempaka-putih",
+          "about": [
+            "Kecamatan Cempaka Putih di Jakarta Pusat punya tiga kelurahan: Cempaka Putih Timur, Cempaka Putih Barat, dan Rawasari. Wilayahnya didominasi permukiman, dengan rumah tapak, kos-kosan, dan ruko di sepanjang jalan-jalan utama seperti Jl. Cempaka Putih Raya dan Jl. Letjen Suprapto.",
+            "Kalau kamu tinggal di klaster atau kompleks perumahan, siapkan juga informasi nama kompleks dan blok supaya pengecekan lebih cepat. Untuk kos dan ruko di jalan utama, pastikan pemilik atau pengelola bangunan mengizinkan pemasangan.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp. Kami cek apakah Fiber atau FWA 5G tersedia di alamatmu."
+          ],
+          "tips": [
+            {
+              "t": "Rumah di kompleks perumahan",
+              "d": "Sebutkan nama kompleks, blok, dan nomor rumah. Beberapa kompleks punya aturan pemasangan sendiri, jadi tanyakan ke pengelola atau RT setempat."
+            },
+            {
+              "t": "Kos dan ruko di jalan utama",
+              "d": "Minta persetujuan pemilik atau pengelola, lalu kirim titik lokasi supaya jalur dan sinyal bisa dicek akurat."
+            },
+            {
+              "t": "Hunian di Rawasari",
+              "d": "Sebutkan patokan alamat seperti nama gang atau toko terdekat supaya pengecekan lebih cepat."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Cempaka Putih Timur atau Barat?",
+              "Bisa dicek per alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Apakah perlu izin pengelola kompleks perumahan?",
+              "Sebaiknya ya. Pemasangan melibatkan perangkat dan kabel di lingkungan tempat tinggal, jadi cek aturan kompleks atau tanyakan ke pengurus RT sebelum jadwal teknisi."
+            ],
+            [
+              "Apakah bisa dipasang di kos atau ruko di Rawasari?",
+              "Bisa diajukan selama pemilik atau pengelola bangunan mengizinkan. Kirim alamat lengkap lewat WhatsApp untuk pengecekan."
+            ],
+            [
+              "Berapa lama pemasangan di Cempaka Putih?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Cempaka Putih, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Menteng": {
+          "slug": "menteng",
+          "about": [
+            "Kecamatan Menteng punya lima kelurahan: Menteng, Pegangsaan, Cikini, Kebon Sirih, dan Gondangdia. Menteng dikenal dengan kawasan hunian lama yang tertata dan banyak bangunan bersejarah, sedangkan Cikini, Kebon Sirih, dan sekitar Stasiun Gondangdia lebih ramai oleh ruko, kantor, dan tempat usaha.",
+            "Rumah besar atau bangunan lama punya kebutuhan pemasangan yang berbeda dari rumah baru. Beri tahu kami jumlah lantai dan letak ruang yang paling sering dipakai, supaya penempatan perangkat bisa disesuaikan. Untuk bangunan bersejarah atau sewaan, pastikan pemilik mengizinkan pemasangan perangkat.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp, lalu kami cek apakah Fiber atau FWA 5G tersedia di alamatmu."
+          ],
+          "tips": [
+            {
+              "t": "Rumah besar dan bangunan lama di Menteng",
+              "d": "Sebutkan jumlah lantai dan ruang yang paling sering dipakai. Untuk bangunan bersejarah, sampaikan ke teknisi supaya perangkat dipasang dengan memperhatikan kondisi bangunan."
+            },
+            {
+              "t": "Ruko dan kantor kecil di Cikini dan Kebon Sirih",
+              "d": "Pastikan pengelola atau pemilik bangunan mengizinkan pemasangan. Untuk gedung bertingkat, tanyakan aturan instalasi ke pengelola gedung."
+            },
+            {
+              "t": "Hunian di Pegangsaan dan Gondangdia",
+              "d": "Sebutkan patokan alamat seperti nama jalan atau gang terdekat supaya pengecekan lebih cepat."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di rumah di kawasan Menteng?",
+              "Bisa dicek per alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Rumah saya besar dan bertingkat. Apakah satu perangkat cukup?",
+              "Itu tergantung ukuran dan bentuk bangunan. Ceritakan jumlah lantai dan luas rumah lewat WhatsApp supaya kami bantu cari penempatan perangkat yang pas."
+            ],
+            [
+              "Bisakah dipasang di ruko atau kantor kecil di Cikini dan Kebon Sirih?",
+              "Bisa diajukan selama pemilik atau pengelola bangunan mengizinkan. Untuk gedung perkantoran bertingkat, tanyakan dulu ke pengelola gedung."
+            ],
+            [
+              "Berapa lama pemasangan di Menteng?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Menteng, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Tanah Abang": {
+          "slug": "tanah-abang",
+          "about": [
+            "Kecamatan Tanah Abang punya tujuh kelurahan: Gelora, Bendungan Hilir, Karet Tengsin, Petamburan, Kebon Melati, Kebon Kacang, dan Kampung Bali. Kawasan Pasar Tanah Abang sangat ramai oleh pedagang. Sekitar Bendungan Hilir dan jalur Sudirman-Thamrin dekat dengan perkantoran, sementara Petamburan, Kampung Bali, dan Kebon Melati banyak berisi rumah rapat dan kos.",
+            "Banyak pekerja kantoran dan pedagang tinggal di kos atau rumah kontrakan di sini. Pastikan pemilik mengizinkan pemasangan sebelum mendaftar. Untuk gang sempit di Petamburan atau Kampung Bali, FWA 5G bisa jadi alternatif tanpa tarik kabel panjang, selama sinyal 5G di lokasimu memadai.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp. Kami cek per alamat, lalu kabari paket yang tersedia."
+          ],
+          "tips": [
+            {
+              "t": "Kos dan rumah kontrakan di Bendungan Hilir dan Karet Tengsin",
+              "d": "Minta persetujuan pemilik atau pengelola lebih dulu, dan siapkan identitas yang masih berlaku."
+            },
+            {
+              "t": "Gang sempit di Petamburan, Kampung Bali, dan Kebon Melati",
+              "d": "Sebutkan patokan seperti nama gang atau warung terdekat. FWA 5G sering lebih cepat terpasang karena tidak perlu tarik kabel panjang."
+            },
+            {
+              "t": "Ruko dan kios sekitar Pasar Tanah Abang",
+              "d": "Pastikan pengelola pasar atau pemilik bangunan mengizinkan pemasangan perangkat sebelum mendaftar."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Petamburan, Kampung Bali, atau Kebon Melati?",
+              "Bisa dicek per alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Apakah bisa pasang di apartemen di Bendungan Hilir atau Gelora?",
+              "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan saja lewat WhatsApp."
+            ],
+            [
+              "Saya punya kios di sekitar Pasar Tanah Abang. Bisa dipasang?",
+              "Bisa diajukan selama pengelola pasar atau pemilik bangunan mengizinkan pemasangan. Kirim alamat lengkap lewat WhatsApp untuk pengecekan."
+            ],
+            [
+              "Berapa lama pemasangan di Tanah Abang?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Tanah Abang, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        },
+        "Johar Baru": {
+          "slug": "johar-baru",
+          "about": [
+            "Kecamatan Johar Baru punya empat kelurahan: Johar Baru, Kampung Rawa, Galur, dan Tanah Tinggi. Wilayahnya kecil tetapi termasuk yang terpadat di Jakarta, dengan rumah-rumah rapat dan gang sempit yang berdekatan satu sama lain.",
+            "Di permukiman padat seperti ini, menarik kabel ke dalam gang tidak selalu mudah, dan kondisi sinyal bisa berbeda antar sisi rumah atau antar lantai. Karena itu kami cek per alamat. Kalau Fiber sulit, FWA 5G bisa jadi pilihan tanpa tarik kabel panjang, selama sinyal 5G di lokasimu memadai. Posisi perangkat FWA umumnya lebih baik di dekat jendela atau di lantai atas.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp, lalu kami kabari paket yang tersedia dan jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Rumah di gang sempit",
+              "d": "Sebutkan nama gang, RT/RW, dan patokan terdekat supaya pengecekan akurat. FWA 5G bisa lebih cepat terpasang karena tidak perlu tarik kabel panjang."
+            },
+            {
+              "t": "Rumah bertingkat dan rumah rapat",
+              "d": "Sebutkan jumlah lantai dan sisi rumah yang menghadap jalan. Posisi perangkat memengaruhi kualitas sinyal."
+            },
+            {
+              "t": "Kos dan kontrakan",
+              "d": "Minta persetujuan pemilik lebih dulu sebelum mendaftar, dan siapkan identitas yang masih berlaku."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Galur, Kampung Rawa, atau Tanah Tinggi?",
+              "Bisa dicek per alamat. Kirim alamat lengkap atau titik lokasi lewat WhatsApp, lalu kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Rumah saya sangat rapat dan gangnya sempit. Apakah masih bisa pasang?",
+              "Mungkin bisa. FWA 5G tidak perlu tarik kabel ke dalam gang, jadi sering jadi solusi, selama sinyal 5G di lokasimu memadai. Kirim alamatmu untuk dicek."
+            ],
+            [
+              "Di mana sebaiknya perangkat FWA diletakkan?",
+              "Umumnya lebih baik di dekat jendela atau di lantai atas, karena sinyal bisa terhalang bangunan rapat. Ceritakan kondisi rumahmu lewat WhatsApp supaya kami bantu."
+            ],
+            [
+              "Berapa lama pemasangan di Johar Baru?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Johar Baru, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ]
+        }
+      }
     },
     {
       "slug": "jakarta-barat",

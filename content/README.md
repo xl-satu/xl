@@ -34,3 +34,10 @@ Kontak (WA, email, nama) di blog diatur dari `site.config.json`.
 2. Isi repo (`akun/repo`), branch, dan token GitHub (fine-grained, hanya repo ini, izin *Contents: Read and write*).
 3. Klik "+ Artikel baru", tulis, lalu "Simpan & terbitkan". Halaman tayang ±1-2 menit setelahnya.
 Token hanya disimpan di browser perangkat itu. Jangan dipakai di perangkat umum.
+
+## Halaman kecamatan (SEO lokal)
+
+Data ada di `content/areas.json` → `areas[i].kecamatan["Nama Kecamatan"]`:
+`slug`, `about` (paragraf pengantar), `tips` (`t` judul, `d` isi), `faq` (`[pertanyaan, jawaban]`; `{{minPrice}}` otomatis jadi harga paket termurah).
+Jalankan `node scripts/build.mjs` → terbentuk `<slug-kota>-<slug-kecamatan>.html` (mis. `jakarta-pusat-gambir.html`), otomatis masuk `sitemap.xml` dan ditautkan dari halaman kota.
+Tambahkan kelurahan yang sudah terkonfirmasi ke `confirmed` supaya muncul label "Tersedia". Makin banyak data lapangan yang asli (nama jalan/komplek, kondisi jaringan), makin unik halamannya.

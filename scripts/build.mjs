@@ -172,10 +172,29 @@ const waLink = (text) => `https://wa.me/${cfg.wa}?text=${encodeURIComponent(text
 // Halaman area dibuat dari index.html (tampilan sama persis dengan beranda),
 // lalu judul/meta/schema diganti dan ditambah bagian "Cakupan Kelurahan".
 // Ubah index.html -> jalankan build -> halaman area ikut berubah.
-function renderArea(a) {
-  const url = `${cfg.siteUrl}/${a.slug}.html`;
+// Halaman kecamatan: data di areas.json -> areas[i].kecamatan[<nama>] = { slug, about[], tips[{t,d}], faq[[q,a]] }
+// Hasil: <slug-kota>-<slug-kecamatan>.html (mis. jakarta-pusat-gambir.html). {{minPrice}} di FAQ diganti harga paket termurah.
+const minPriceNum = Math.min(...areaData.packages.map((k) => k.price));
+function kecMeta(a, kec, kd) {
+  const list = a.kelurahan[kec];
+  const sample = list.slice(0, 3).join(', ') + (list.length > 3 ? ', dll' : '');
+  return {
+    title: `Pasang WiFi XL Home ${kec}, ${a.name} | XL SATU`,
+    desc: `Pasang WiFi XL Home (XL SATU) di Kecamatan ${kec}, ${a.name}: ${sample}. Mulai Rp${minPriceNum / 1000}rb/bln. Cek coverage gratis.`,
+    h1: `Pasang WiFi XL Home (XL SATU) di Kecamatan ${kec}, ${a.name}`,
+    about: kd.about,
+    faq: kd.faq.map(([q, ans]) => [q, ans.replace(/\{\{minPrice\}\}/g, rp(minPriceNum))]),
+  };
+}
+
+function renderArea(a, kecKey = null) {
+  const kd = kecKey ? a.kecamatan[kecKey] : null;
+  const label = kd ? `Kecamatan ${kecKey}, ${a.name}` : a.name;
+  const url = `${cfg.siteUrl}/${kd ? `${a.slug}-${kd.slug}` : a.slug}.html`;
+  const meta = kd ? kecMeta(a, kecKey, kd) : a;
   const siblings = areaData.areas.filter((x) => x.slug !== a.slug);
-  const kecs = Object.entries(a.kelurahan);
+  const kecAll = Object.entries(a.kelurahan);
+  const kecs = kd ? kecAll.filter(([k]) => k === kecKey) : kecAll;
   const totalKel = kecs.reduce((n, [, v]) => n + v.length, 0);
   const confirmed = new Set(a.confirmed || []);
   let h = read('index.html');
@@ -191,31 +210,33 @@ function renderArea(a) {
   const setAttr = (re, val) => mustRe(re, (m, p1, p2) => p1 + esc(val) + p2);
 
   // ---- meta & judul ----
-  mustRe(/<title>[\s\S]*?<\/title>/, `<title>${esc(a.title)}</title>`);
-  setAttr(/(<meta name="description" content=")[^"]*(")/, a.desc);
-  setAttr(/(<meta property="og:title" content=")[^"]*(")/, a.title);
-  setAttr(/(<meta property="og:description" content=")[^"]*(")/, a.desc);
+  mustRe(/<title>[\s\S]*?<\/title>/, `<title>${esc(meta.title)}</title>`);
+  setAttr(/(<meta name="description" content=")[^"]*(")/, meta.desc);
+  setAttr(/(<meta property="og:title" content=")[^"]*(")/, meta.title);
+  setAttr(/(<meta property="og:description" content=")[^"]*(")/, meta.desc);
   setAttr(/(<meta property="og:url" content=")[^"]*(")/, url);
   setAttr(/(<link rel="canonical" href=")[^"]*(")/, url);
-  setAttr(/(<meta name="twitter:title" content=")[^"]*(")/, a.title);
-  setAttr(/(<meta name="twitter:description" content=")[^"]*(")/, a.desc);
+  setAttr(/(<meta name="twitter:title" content=")[^"]*(")/, meta.title);
+  setAttr(/(<meta name="twitter:description" content=")[^"]*(")/, meta.desc);
 
   // ---- schema.org (menggantikan JSON-LD beranda) ----
-  const faqLd = a.faq.map(([q, ans]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ans } }));
+  const faqLd = meta.faq.map(([q, ans]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ans } }));
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Beranda', item: `${cfg.siteUrl}/` },
-        { '@type': 'ListItem', position: 2, name: a.name, item: url } ] },
-      { '@type': 'Service', '@id': `${url}#service`, name: `Pasang WiFi XL SATU (XL HOME) ${a.name}`,
+        ...(kd ? [{ '@type': 'ListItem', position: 2, name: a.name, item: `${cfg.siteUrl}/${a.slug}.html` },
+                  { '@type': 'ListItem', position: 3, name: `Kecamatan ${kecKey}`, item: url }]
+               : [{ '@type': 'ListItem', position: 2, name: a.name, item: url }]) ] },
+      { '@type': 'Service', '@id': `${url}#service`, name: `Pasang WiFi XL SATU (XL HOME) ${label}`,
         serviceType: 'Internet rumah FWA 5G dan Fiber Optik (FTTH)', url,
         provider: { '@type': 'Organization', '@id': `${cfg.siteUrl}/#org`, name: 'XL SATU - Sales Resmi Jabodetabek', url: `${cfg.siteUrl}/`, telephone: `+${cfg.wa}` },
         areaServed: { '@type': 'AdministrativeArea', name: a.name,
           containsPlace: kecs.map(([kec, list]) => ({ '@type': 'AdministrativeArea', name: `Kecamatan ${kec}, ${a.name}`,
             containsPlace: list.map((k) => ({ '@type': 'AdministrativeArea', name: `Kelurahan ${k}, Kecamatan ${kec}, ${a.name}` })) })) },
-        description: a.desc,
-        hasOfferCatalog: { '@type': 'OfferCatalog', name: `Paket Internet Rumah XL SATU ${a.name}`, itemListElement: areaData.packages.map((k) => ({
+        description: meta.desc,
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: `Paket Internet Rumah XL SATU ${label}`, itemListElement: areaData.packages.map((k) => ({
           '@type': 'Offer', name: `${k.name} ${k.speed}`, description: k.schemaDesc, price: String(k.price), priceCurrency: 'IDR', url: `${url}#paket`,
           priceSpecification: { '@type': 'UnitPriceSpecification', price: String(k.price), priceCurrency: 'IDR', unitCode: 'MON', valueAddedTaxIncluded: false } })) } },
       { '@type': 'FAQPage', mainEntity: faqLd }
@@ -235,13 +256,13 @@ function renderArea(a) {
     (m, p1, p2) => `${p1}<a role="menuitem" href="index.html">Beranda</a>\n  ${p2}\n  <a role="menuitem" href="#coverage" onclick="closeNavMenu();goToSection('coverage');return false;">Kelurahan</a>`);
 
   // ---- judul bagian paket ----
-  mustStr('<h1 class="section-title">Pasang WiFi XL Home (XL SATU) di Jakarta &amp; Jabodetabek</h1>', `<h1 class="section-title">${esc(a.h1)}</h1>`);
+  mustStr('<h1 class="section-title">Pasang WiFi XL Home (XL SATU) di Jakarta &amp; Jabodetabek</h1>', `<h1 class="section-title">${esc(meta.h1)}</h1>`);
   mustStr('<div class="section-sub">Internet rumah FWA 5G &amp; Fiber untuk Jakarta Pusat, Barat, Selatan, Timur &amp; Utara. Ketersediaan mengikuti alamat</div>',
-    `<div class="section-sub">Paket internet rumah XL HOME (XL SATU) untuk ${esc(a.name)}: FWA 5G &amp; Fiber. Ketersediaan mengikuti alamat pemasangan</div>`);
+    `<div class="section-sub">Paket internet rumah XL HOME (XL SATU) untuk ${esc(label)}: FWA 5G &amp; Fiber. Ketersediaan mengikuti alamat pemasangan</div>`);
 
   // ---- cakupan kelurahan + FAQ area (menggantikan FAQ beranda) ----
-  const waArea = waLink(`Halo, saya tertarik pasang XL SATU (XL HOME) di area ${a.name}. Boleh cek coverage dan info promo?`);
-  const kecCards = kecs.map(([kec, list]) => `<article class="cov-kec" data-kec="${esc(kec)}"><header><h3>Kecamatan ${esc(kec)}</h3><span>${list.length} kelurahan</span></header><ul>${list.map((k) => `<li><a class="cov-kel${confirmed.has(k) ? ' ok' : ''}" href="${esc(waLink(`Halo, saya di Kel. ${k}, Kec. ${kec}, ${a.name}. Boleh dicek apakah XL HOME bisa dipasang di sini?`))}" target="_blank" rel="noopener noreferrer" data-kel="${esc(k)}" data-kec="${esc(kec)}">${esc(k)}${confirmed.has(k) ? '<i>Tersedia</i>' : ''}</a></li>`).join('')}</ul></article>`).join('\n');
+  const waArea = waLink(`Halo, saya tertarik pasang XL SATU (XL HOME) di area ${label}. Boleh cek coverage dan info promo?`);
+  const kecCards = kecs.map(([kec, list]) => `<article class="cov-kec" data-kec="${esc(kec)}"><header><h3>${!kd && a.kecamatan && a.kecamatan[kec] ? `<a href="${a.slug}-${a.kecamatan[kec].slug}.html">Kecamatan ${esc(kec)}</a>` : `Kecamatan ${esc(kec)}`}</h3><span>${list.length} kelurahan</span></header><ul>${list.map((k) => `<li><a class="cov-kel${confirmed.has(k) ? ' ok' : ''}" href="${esc(waLink(`Halo, saya di Kel. ${k}, Kec. ${kec}, ${a.name}. Boleh dicek apakah XL HOME bisa dipasang di sini?`))}" target="_blank" rel="noopener noreferrer" data-kel="${esc(k)}" data-kec="${esc(kec)}">${esc(k)}${confirmed.has(k) ? '<i>Tersedia</i>' : ''}</a></li>`).join('')}</ul></article>`).join('\n');
   const legend = confirmed.size
     ? '<p class="cov-note">Label <b>Tersedia</b> = jaringan sudah terkonfirmasi di kelurahan tersebut. Kelurahan lain tetap bisa dicek per alamat.</p>'
     : '<p class="cov-note">Ketersediaan Fiber atau FWA 5G berbeda di tiap gang dan tiap jalan, jadi kami cek langsung per alamat pemasangan kamu.</p>';
@@ -262,36 +283,42 @@ function renderArea(a) {
     if(empty)empty.hidden=any;
   });
 })();`;
+  const tipsHtml = kd ? `<div class="kec-tips"><h3>Tips pasang internet rumah di ${esc(label)}</h3><ul>${kd.tips.map((t) => `<li><strong>${esc(t.t)}</strong><span>${esc(t.d)}</span></li>`).join('')}</ul></div>` : '';
+  const otherKec = kd ? Object.entries(a.kecamatan).filter(([k]) => k !== kecKey) : [];
+  const moreLinks = kd
+    ? ` Lihat juga halaman <a href="${a.slug}.html">pasang WiFi XL Home di ${esc(a.name)}</a>${otherKec.length ? `, atau kecamatan lain: ${otherKec.map(([k, v]) => `<a href="${a.slug}-${v.slug}.html">${esc(k)}</a>`).join(', ')}` : ''}.`
+    : (siblings.length ? ` Tinggal di area lain? Lihat juga ${siblings.map((s) => `<a href="${s.slug}.html">pasang WiFi XL Home di ${esc(s.name)}</a>`).join(', ')}.` : '');
   const covSection = `<!-- CAKUPAN KELURAHAN -->
   <div class="section cov" id="coverage">
-  <h2 class="section-title">Cakupan Kelurahan di ${esc(a.name)}</h2>
-  <div class="section-sub">${kecs.length} kecamatan &middot; ${totalKel} kelurahan. Ketuk kelurahanmu untuk langsung chat sales dan cek jaringan XL SATU.</div>
-  <div class="cov-about">${a.about.map((t) => `<p>${esc(t)}</p>`).join('')}</div>
+  <h2 class="section-title">Cakupan Kelurahan di ${esc(label)}</h2>
+  <div class="section-sub">${kd ? '' : `${kecs.length} kecamatan &middot; `}${totalKel} kelurahan. Ketuk kelurahanmu untuk langsung chat sales dan cek jaringan XL SATU.</div>
+  <div class="cov-about">${meta.about.map((t) => `<p>${esc(t)}</p>`).join('')}</div>
   <div class="cov-search"><input type="search" id="cov-q" placeholder="Cari kelurahan atau kecamatan..." aria-label="Cari kelurahan atau kecamatan" autocomplete="off"></div>
   <div class="cov-grid">
 ${kecCards}
   </div>
   <p class="cov-empty" id="cov-empty" hidden>Kelurahan tidak ditemukan. Kirim alamatmu lewat WhatsApp, kami bantu cek manual.</p>
   ${legend}
-  <p class="cov-cta">Ketuk nama kelurahanmu untuk langsung chat sales di WhatsApp, atau <a href="${waArea}" target="_blank" rel="noopener noreferrer">chat WhatsApp Sales</a> tanpa memilih kelurahan. Mau kirim alamat sekalian? Buka <a href="cek-coverage.html">halaman Cek Coverage</a>.${siblings.length ? ` Tinggal di area lain? Lihat juga ${siblings.map((s) => `<a href="${s.slug}.html">pasang WiFi XL Home di ${esc(s.name)}</a>`).join(', ')}.` : ''}</p>
+  ${tipsHtml}
+  <p class="cov-cta">Ketuk nama kelurahanmu untuk langsung chat sales di WhatsApp, atau <a href="${waArea}" target="_blank" rel="noopener noreferrer">chat WhatsApp Sales</a> tanpa memilih kelurahan. Mau kirim alamat sekalian? Buka <a href="cek-coverage.html">halaman Cek Coverage</a>.${moreLinks}</p>
   </div>
   <script>${covJs}</script>
 
   <!-- FAQ -->
   <div class="section faq" id="faq">
-  <h2 class="section-title">Pertanyaan Umum Pasang WiFi di ${esc(a.name)}</h2>
+  <h2 class="section-title">Pertanyaan Umum Pasang WiFi di ${esc(label)}</h2>
   <div class="section-sub">Jawaban singkat sebelum kamu daftar</div>
-  ${a.faq.map(([qq, ans]) => `<details><summary>${esc(qq)}</summary><p>${esc(ans)}</p></details>`).join('')}
+  ${meta.faq.map(([qq, ans]) => `<details><summary>${esc(qq)}</summary><p>${esc(ans)}</p></details>`).join('')}
   </div>`;
   mustRe(/<!-- FAQ -->\s*<div class="section faq" id="faq">[\s\S]*?<\/script>/, covSection);
 
   // ---- pesan WA umum di beranda -> spesifik area ----
   const genMsg = encodeURIComponent('Halo, saya mau cek apakah XL HOME bisa dipasang di area saya.');
   mustStr(genMsg, genMsg);
-  h = h.split(genMsg).join(encodeURIComponent(`Halo, saya mau cek apakah XL HOME bisa dipasang di area ${a.name}.`));
+  h = h.split(genMsg).join(encodeURIComponent(`Halo, saya mau cek apakah XL HOME bisa dipasang di area ${label}.`));
   const genTail = 'bisa%20dipasang%20di%20area%20saya%3F';
   mustStr(genTail, genTail);
-  h = h.split(genTail).join(encodeURIComponent(`bisa dipasang di area ${a.name}?`));
+  h = h.split(genTail).join(encodeURIComponent(`bisa dipasang di area ${label}?`));
 
   // ---- halaman privasi beranda tidak diduplikasi di halaman area ----
   mustRe(/<!-- PRIVACY PAGE -->[\s\S]*?<!-- FOOTER -->/, '<div id="page-privacy"></div>\n\n<!-- FOOTER -->');
@@ -307,6 +334,13 @@ ${kecCards}
  .cov-kec { background: #fff; border: 1px solid #E2EAF8; border-radius: 16px; box-shadow: var(--shadow); padding: 18px 18px 16px; }
  .cov-kec header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; }
  .cov-kec h3 { font-size: 17px; font-weight: 800; color: var(--blue); }
+ .cov-kec h3 a { color: inherit; text-decoration: none; }
+ .cov-kec h3 a:hover { text-decoration: underline; }
+ .kec-tips { max-width: 860px; margin: 28px auto 0; background: #fff; border: 1px solid #E2EAF8; border-radius: 16px; box-shadow: var(--shadow); padding: 20px 22px; }
+ .kec-tips h3 { font-size: 17px; font-weight: 800; color: var(--blue); margin-bottom: 12px; }
+ .kec-tips ul { list-style: none; display: grid; gap: 12px; }
+ .kec-tips li strong { display: block; font-size: 15px; color: var(--dark); margin-bottom: 2px; }
+ .kec-tips li span { font-size: 14px; line-height: 1.6; color: var(--gray-text); }
  .cov-kec header span { font-size: 12px; color: var(--gray-mid); white-space: nowrap; }
  .cov-kec ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
  .cov-kel { display: inline-block; text-decoration: none; font: inherit; font-size: 13px; color: var(--blue-mid); background: var(--sky); border: 1px solid transparent; border-radius: 999px; padding: 6px 12px; cursor: pointer; transition: border-color .15s, background .15s; }
@@ -366,7 +400,10 @@ const wanted = new Set(posts.map((p) => `${p.slug}.html`));
 for (const f of fs.readdirSync(P('blog'))) if (f.endsWith('.html') && !wanted.has(f)) fs.unlinkSync(P('blog', f)); // artikel yang dihapus/draft ikut hilang
 for (const p of posts) fs.writeFileSync(P('blog', `${p.slug}.html`), renderPost(p));
 fs.writeFileSync(P('blog.html'), renderIndex());
-for (const a of areaData.areas) fs.writeFileSync(P(`${a.slug}.html`), renderArea(a));
+for (const a of areaData.areas) {
+  fs.writeFileSync(P(`${a.slug}.html`), renderArea(a));
+  for (const kec of Object.keys(a.kecamatan || {})) fs.writeFileSync(P(`${a.slug}-${a.kecamatan[kec].slug}.html`), renderArea(a, kec));
+}
 fs.writeFileSync(P('cek-coverage.html'), renderCek());
 
 const urls = [{ loc: `${cfg.siteUrl}/blog.html`, mod: posts[0]?.updated || posts[0]?.date || today },
@@ -378,9 +415,11 @@ const areaSlugs = new Set(areaData.areas.map((a) => `${a.slug}.html`));
 const allUrls = [
   ...(cfg.staticPages || []).filter((s) => !areaSlugs.has(s.path)).map((s) => ({ loc: `${cfg.siteUrl}/${s.path}`, mod: s.lastmod })),
   ...areaData.areas.map((a) => ({ loc: `${cfg.siteUrl}/${a.slug}.html`, mod: a.lastmod || today })),
+  ...areaData.areas.flatMap((a) => Object.values(a.kecamatan || {}).map((kd) => ({ loc: `${cfg.siteUrl}/${a.slug}-${kd.slug}.html`, mod: kd.lastmod || a.lastmod || today }))),
   ...urls,
 ];
 fs.writeFileSync(P('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allUrls.map((u) => `<url><loc>${u.loc}</loc><lastmod>${u.mod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 
 console.log(`Area: ${areaData.areas.map((a) => a.slug).join(', ')}`);
+console.log(`Kecamatan: ${areaData.areas.reduce((n, a) => n + Object.keys(a.kecamatan || {}).length, 0)} halaman`);
 console.log(`OK: ${posts.length} artikel -> ${posts.map((p) => p.slug).join(', ')}`);

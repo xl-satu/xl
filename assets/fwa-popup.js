@@ -1,7 +1,7 @@
 /* Popup semua paket: animasi speed meter -> detail paket -> auto text WA. Data harga/judul diambil dari kartu, jadi selalu sinkron. */
 (function () {
   'use strict';
-  var WA = '6287810963528', MAX = 1000, ARC = Math.PI * 100;
+  var WA = '6287747643339', MAX = 1000, ARC = Math.PI * 100;
   // Konfigurasi per paket. from = kecepatan standar sebelum Speed Booster (animasi 2 tahap)
   var C = {
     fwa: { dev: 7, img: 'images/fwa-perangkat-xl-satu.webp', badge: 'FWA 5G', sub: 'Paket Bulanan Reguler &middot; Tanpa kabel fiber', cap: 'Mengukur kecepatan WiFi 5G...', end: 'Hingga 100 Mbps. Ngebut!', tiles: ['5G + WiFi 6', 'Dual band 2.4 &amp; 5 GHz', 'Besok*', 'Bisa terpasang'],
