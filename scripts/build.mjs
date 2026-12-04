@@ -155,7 +155,7 @@ function renderPost(p) {
 <p class="crumb"><a href="${root}index.html">Beranda</a> / <a href="${root}blog.html">Blog</a> / ${esc(p.category)}</p>
 <h1>${esc(p.title)}</h1>
 <p class="meta"><time datetime="${p.date}">${fmtLong(p.date)}</time> &middot; Oleh ${esc(author)} &middot; ${p.minutes} menit baca</p>
-${p.image ? `<img class="hero" src="${root}${p.image}" alt="${esc(p.imageAlt || p.title)}" width="1080" height="360">` : ''}
+${p.image ? `<img class="hero" src="${root}${p.image}" alt="${esc(p.imageAlt || p.title)}" width="1080" height="360" fetchpriority="high" decoding="async">` : ''}
 ${body}
 ${p.cta === false || customCta ? '' : cta(root, undefined, p.title)}
 ${related(p, root)}${areaLinks(root)}${comments}
