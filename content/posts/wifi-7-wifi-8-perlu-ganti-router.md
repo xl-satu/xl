@@ -2,6 +2,7 @@
 title: "Wi-Fi 7 Sudah di Indonesia, Wi-Fi 8 Menyusul: Perlu Ganti Router?"
 date: 2026-10-03
 category: Teknologi
+seoTitle: "Wi-Fi 7 dan Wi-Fi 8: Perlu Ganti Router?"
 image: images/banner-wifi-7-8.webp
 imageAlt: Wi-Fi 7 dan Wi-Fi 8 untuk internet rumah
 description: Wi-Fi 7 sudah resmi hadir di Indonesia dan Wi-Fi 8 mulai diperkenalkan. Simak apa bedanya, kapan perlu ganti router, dan tren internet rumah FWA 2026.

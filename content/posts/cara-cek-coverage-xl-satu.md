@@ -2,6 +2,7 @@
 title: Cara Cek Coverage XL SATU di Alamat Rumahmu Sebelum Berlangganan
 date: 2026-09-27
 category: Tips
+seoTitle: "Cara Cek Coverage XL SATU di Alamat Rumah"
 image: images/banner-4.webp
 description: Langkah mudah cek apakah alamat rumahmu di Jabodetabek sudah tercover internet rumah XL SATU, lengkap dengan tips kirim titik lokasi.
 author: XL SATU

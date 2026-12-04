@@ -2,6 +2,7 @@
 title: 5 Tips Memilih Paket WiFi Rumah untuk Keluarga, Biar Tidak Boros
 date: 2026-09-26
 category: Tips
+seoTitle: "5 Tips Memilih Paket WiFi Rumah untuk Keluarga"
 image: images/banner-3.webp
 description: Panduan memilih paket internet rumah XL SATU sesuai jumlah anggota keluarga dan kebiasaan pakai internet, plus info bonus bayar di muka.
 author: XL SATU

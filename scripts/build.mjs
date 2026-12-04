@@ -90,8 +90,8 @@ function fixLinks(html, root) {
 }
 
 function head({ title, desc, canonical, image, type, extra = '', root }) {
-  const img = image ? (/^https?:/.test(image) ? image : `${cfg.siteUrl}/${image}`) : '';
-  return `<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canonical}"><meta name="robots" content="index, follow"><meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(cfg.siteName)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}">${img ? `<meta property="og:image" content="${img}">` : ''}<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="${root}images/favicon/favicon-32.png">${extra}<style>
+  const img = image ? (/^https?:/.test(image) ? image : `${cfg.siteUrl}/${image}`) : `${cfg.siteUrl}/images/og-paket.png`; // fallback: preview share selalu ada gambar
+  return `<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canonical}"><meta name="robots" content="index, follow"><meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(cfg.siteName)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="id_ID"><meta property="og:image" content="${img}"><meta property="og:image:alt" content="${esc(title)}"><meta name="author" content="${esc(cfg.defaultAuthor)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}"><link rel="icon" href="${root}images/favicon/favicon-32.png">${extra}<style>
 ${style}</style>${gtag}
 </head><body>`;
 }
@@ -111,19 +111,31 @@ function related(post, root) {
   return `<h2>Baca juga</h2><ul class="related">${pick.map((p) => `<li><a href="${root}blog/${p.slug}.html">${esc(p.title)}</a></li>`).join('')}</ul>`;
 }
 
+function areaLinks(root) {
+  const as = areaData.areas;
+  if (!as.length) return '';
+  return `<h2>Pasang WiFi XL Home di Area Kamu</h2><ul class="related">${as.map((a) => `<li><a href="${root}${a.slug}.html">Pasang WiFi XL Home di ${esc(a.name)}</a></li>`).join('')}</ul>`;
+}
+
 function renderPost(p) {
   const root = '../';
   const url = `${cfg.siteUrl}/blog/${p.slug}.html`;
   const author = p.author || cfg.defaultAuthor;
   const modified = p.updated || p.date;
-  const ld = {
-    '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
+  const crumbs = { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Beranda', item: `${cfg.siteUrl}/` },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${cfg.siteUrl}/blog.html` },
+    { '@type': 'ListItem', position: 3, name: p.title, item: url },
+  ] };
+  const post = {
+    '@type': 'BlogPosting', headline: p.title, description: p.description, inLanguage: 'id-ID',
     datePublished: p.date, dateModified: modified, mainEntityOfPage: url,
     ...(p.image ? { image: `${cfg.siteUrl}/${p.image}` } : {}),
     author: { '@type': 'Person', name: author },
     publisher: { '@type': 'Organization', name: cfg.siteName, logo: { '@type': 'ImageObject', url: `${cfg.siteUrl}/images/logo.png` } },
   };
-  const extra = `<meta property="article:published_time" content="${p.date}"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
+  const ld = { '@context': 'https://schema.org', '@graph': [post, crumbs] };
+  const extra = `<meta property="article:published_time" content="${p.date}"><meta property="article:modified_time" content="${modified}"><meta property="article:section" content="${esc(p.category)}"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
   let body = render(p.body);
   let customCta = false;
   body = body.replace(/<div class="cta">\n([\s\S]*?)\n<\/div>/, (_, inner) => { customCta = true; return cta(root, inner, p.title); }); // ::: cta ... :::
@@ -134,7 +146,10 @@ function renderPost(p) {
 <h2>Komentar</h2>
 <noscript><p>Aktifkan JavaScript untuk melihat dan menulis komentar.</p></noscript>
 </section>` : '';
-  return head({ title: `${p.title} | Blog ${cfg.siteName}`, desc: p.description, canonical: url, image: p.image, type: 'article', extra, root }) +
+  const fullTitle = `${p.seoTitle || p.title} | Blog ${cfg.siteName}`;
+  const shortTitle = `${p.seoTitle || p.title} | ${cfg.siteName}`;
+  const seoTitle = fullTitle.length <= 62 ? fullTitle : (shortTitle.length <= 62 ? shortTitle : (p.seoTitle || p.title)); // judul SERP maks ~60 karakter
+  return head({ title: seoTitle, desc: p.description, canonical: url, image: p.image, type: 'article', extra, root }) +
     vars(navT, root) +
     `<article>
 <p class="crumb"><a href="${root}index.html">Beranda</a> / <a href="${root}blog.html">Blog</a> / ${esc(p.category)}</p>
@@ -143,7 +158,7 @@ function renderPost(p) {
 ${p.image ? `<img class="hero" src="${root}${p.image}" alt="${esc(p.imageAlt || p.title)}" width="1080" height="360">` : ''}
 ${body}
 ${p.cta === false || customCta ? '' : cta(root, undefined, p.title)}
-${related(p, root)}${comments}
+${related(p, root)}${areaLinks(root)}${comments}
 </article>
 ` + vars(footT, root) +
     (showComments ? `<script src="${root}assets/comments.js" defer></script>` : '') + '</body></html>\n';
@@ -156,7 +171,15 @@ function renderIndex() {
   for (const p of posts) if (!cats.includes(p.category)) cats.push(p.category);
   const cards = posts.map((p) => `<div class="card" data-cat="${esc(p.category)}"><a href="blog/${p.slug}.html">${p.image ? `<img src="${p.image}" alt="${esc(p.imageAlt || p.title)}" loading="lazy" width="1080" height="360">` : ''}<time datetime="${p.date}">${fmtShort(p.date)}</time><h2>${esc(p.title)}</h2><span class="more">Baca Selengkapnya &rsaquo;</span></a></div>`).join('');
   const desc = `Artikel tips, panduan, dan promo internet rumah ${cfg.siteName} untuk keluarga di Jabodetabek.`;
-  return head({ title: `Blog ${cfg.siteName} | Tips, Panduan & Promo Internet Rumah`, desc, canonical: `${cfg.siteUrl}/blog.html`, image: posts[0]?.image, type: 'website', root }) +
+  const ldIdx = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', '@id': `${cfg.siteUrl}/blog.html#page`, url: `${cfg.siteUrl}/blog.html`, name: `Blog ${cfg.siteName}`, description: desc, inLanguage: 'id-ID', isPartOf: { '@type': 'WebSite', name: cfg.siteName, url: `${cfg.siteUrl}/` } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: `${cfg.siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${cfg.siteUrl}/blog.html` } ] },
+    { '@type': 'ItemList', itemListElement: posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${cfg.siteUrl}/blog/${p.slug}.html`, name: p.title })) },
+  ] };
+  const extraIdx = `<script type="application/ld+json">${JSON.stringify(ldIdx).replace(/</g, '\\u003c')}</script>`;
+  return head({ title: `Blog ${cfg.siteName} | Tips, Panduan & Promo Internet Rumah`, desc, canonical: `${cfg.siteUrl}/blog.html`, image: posts[0]?.image, type: 'website', extra: extraIdx, root }) +
     vars(navT, root) +
     `<main class="wrap"><h1>Blog ${esc(cfg.siteName)}</h1><div class="chips"><button class="chip on" data-f="All">All</button>${cats.map((c) => `<button class="chip" data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div><div class="grid" id="g">${cards}</div></main>` +
     vars(footT, root) +

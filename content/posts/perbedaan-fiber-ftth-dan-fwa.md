@@ -2,6 +2,7 @@
 title: "Bedanya Internet Fiber (FTTH) dan FWA: Mana yang Cocok untuk Rumahmu?"
 date: 2026-09-28
 category: Paket
+seoTitle: "Beda Internet Fiber (FTTH) dan FWA: Pilih Mana?"
 image: images/banner-2.webp
 description: Penjelasan sederhana perbedaan FTTH dan FWA XL SATU, dari kecepatan sampai kestabilan, supaya kamu tidak salah pilih paket WiFi rumah.
 author: XL SATU
