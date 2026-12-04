@@ -690,7 +690,369 @@
         ]
       },
       "confirmed": [],
-      "lastmod": "2026-12-02"
+      "lastmod": "2026-12-04",
+      "kecamatan": {
+        "Cengkareng": {
+          "slug": "cengkareng",
+          "about": [
+            "Kecamatan Cengkareng di Jakarta Barat terdiri dari enam kelurahan: Cengkareng Barat, Cengkareng Timur, Duri Kosambi, Kapuk, Kedaung Kali Angke, dan Rawa Buaya. Wilayahnya luas dan beragam: ada permukiman padat di sekitar jalan-jalan lingkungan, perumahan dan cluster, kos-kosan pekerja, sampai ruko di sepanjang jalan besar seperti Daan Mogot.",
+            "Karena kondisi tiap blok berbeda, ketersediaan jaringan tidak bisa disamaratakan satu kelurahan. Di perumahan yang sudah tertata, jalur Fiber lebih mungkin tersedia. Di gang padat atau area yang jalurnya sulit dijangkau, FWA 5G dengan router WiFi 6 bisa jadi alternatif tanpa tarik kabel panjang, selama sinyal 5G di rumahmu memadai.",
+            "Cukup kirim alamat atau titik lokasi lewat WhatsApp, tanpa mengisi form. Kami cek dulu jaringan di alamatmu, lalu kabari paket yang tersedia dan jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Perumahan dan cluster (Cengkareng Timur, Kapuk, Duri Kosambi)",
+              "d": "Sebutkan nama perumahan, blok, dan nomor rumah. Sebagian cluster punya aturan pengelola untuk instalasi, jadi lebih baik tanyakan dulu ke pengelola."
+            },
+            {
+              "t": "Kos pekerja di Cengkareng Barat dan Rawa Buaya",
+              "d": "Minta izin pemilik kos sebelum daftar. Satu paket bisa dipakai bersama penghuni selama jumlah perangkat masih dalam batas paket yang dipilih."
+            },
+            {
+              "t": "Ruko di sepanjang Daan Mogot dan jalan utama",
+              "d": "Pastikan pemilik bangunan mengizinkan pemasangan perangkat. Untuk usaha dengan banyak perangkat, tanyakan paket 300 Mbps ke atas atau XL SATU BIZ."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Cengkareng Barat, Kapuk, atau Rawa Buaya?",
+              "Bisa dicek. Ketersediaan berbeda di tiap blok dan gang, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia di alamatmu."
+            ],
+            [
+              "Saya tinggal di perumahan atau cluster di Cengkareng. Apakah bisa pasang?",
+              "Bisa diajukan. Sebutkan nama perumahan dan blok saat menghubungi kami karena sebagian cluster punya aturan instalasi dari pengelola."
+            ],
+            [
+              "Mana yang lebih cocok di Cengkareng, Fiber atau FWA 5G?",
+              "Tergantung hasil cek alamat. Fiber cocok untuk koneksi kabel yang stabil dengan banyak perangkat. FWA 5G cocok kalau ingin cepat terpasang tanpa tarik kabel dan sinyal 5G di lokasimu mendukung."
+            ],
+            [
+              "Berapa lama pemasangan di Cengkareng?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Cengkareng, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Grogol Petamburan": {
+          "slug": "grogol-petamburan",
+          "about": [
+            "Kecamatan Grogol Petamburan di Jakarta Barat terdiri dari tujuh kelurahan: Grogol, Jelambar, Jelambar Baru, Tanjung Duren Selatan, Tanjung Duren Utara, Tomang, dan Wijaya Kusuma. Kawasan ini ramai oleh kampus, pusat perbelanjaan, dan apartemen di sekitar Tanjung Duren, sementara Jelambar, Tomang, dan Wijaya Kusuma banyak berisi rumah tapak, kos, dan ruko.",
+            "Banyak mahasiswa dan pekerja ngekos di sekitar Grogol dan Tanjung Duren, sehingga kebutuhan WiFi bersama untuk beberapa penghuni cukup umum. Untuk rumah dan kos, kami cek dulu jalur Fiber di alamatmu. Kalau belum tersedia, FWA 5G bisa menjadi pilihan tanpa tarik kabel, selama sinyal 5G di lokasimu memadai.",
+            "Layanan kami untuk rumah tinggal, kos, dan ruko. Apartemen belum dilayani saat ini. Kirim alamat atau titik lokasi lewat WhatsApp, tanpa form, dan kami kabari paket yang tersedia."
+          ],
+          "tips": [
+            {
+              "t": "Kos mahasiswa dan pekerja (Grogol, Tanjung Duren)",
+              "d": "Minta persetujuan pemilik kos lebih dulu. Pilih paket sesuai jumlah perangkat penghuni, mulai 100 Mbps untuk beberapa orang."
+            },
+            {
+              "t": "Rumah tapak di Jelambar, Tomang, dan Wijaya Kusuma",
+              "d": "Sebutkan patokan seperti nama jalan, gang, atau warung terdekat supaya pengecekan lebih akurat."
+            },
+            {
+              "t": "Ruko dan usaha kecil",
+              "d": "Pastikan pemilik bangunan mengizinkan pemasangan. Untuk kebutuhan lebih besar, tanyakan paket 300 Mbps hingga 1 Gbps via WhatsApp."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Tomang, Jelambar, atau Tanjung Duren?",
+              "Bisa dicek. Ketersediaan berbeda di tiap jalan dan gang, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Saya ngekos di dekat kampus di Grogol. Perlu izin pemilik?",
+              "Perlu. Pemasangan melibatkan perangkat dan kabel di bangunan, jadi minta persetujuan pemilik atau pengelola kos dulu."
+            ],
+            [
+              "Apakah bisa pasang di apartemen di Tanjung Duren?",
+              "Saat ini belum. Kami melayani rumah tinggal, kos, dan ruko. Kalau ragu soal jenis bangunanmu, tanyakan saja lewat WhatsApp."
+            ],
+            [
+              "Berapa lama pemasangan di Grogol Petamburan?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Grogol Petamburan, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Taman Sari": {
+          "slug": "taman-sari",
+          "about": [
+            "Kecamatan Taman Sari di Jakarta Barat terdiri dari delapan kelurahan: Glodok, Keagungan, Krukut, Mangga Besar, Maphar, Pinangsia, Tangki, dan Taman Sari. Kawasannya didominasi perdagangan dan permukiman lama di sekitar Glodok dan Kota Tua, dengan banyak ruko, toko, dan rumah berhimpitan di jalan-jalan sempit.",
+            "Di kawasan niaga seperti Glodok dan Mangga Besar, banyak bangunan berfungsi ganda sebagai tempat tinggal dan usaha, sehingga kebutuhan internet stabil untuk kasir, CCTV, dan pesanan online cukup tinggi. Di area padat dengan jalur kabel yang sulit, FWA 5G bisa jadi alternatif cepat terpasang, selama sinyal 5G di lokasimu memadai.",
+            "Kamu cukup kirim alamat atau titik lokasi lewat WhatsApp. Kami cek jaringannya dan kabari paket serta jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Ruko dan toko (Glodok, Mangga Besar, Pinangsia)",
+              "d": "Pastikan pemilik atau pengelola bangunan mengizinkan pemasangan. Untuk kasir, CCTV, dan banyak perangkat, pertimbangkan paket 250-300 Mbps."
+            },
+            {
+              "t": "Rumah di gang sempit (Krukut, Tangki, Maphar)",
+              "d": "Sebutkan nama gang atau patokan terdekat. FWA 5G sering lebih cepat terpasang karena tidak perlu tarik kabel panjang."
+            },
+            {
+              "t": "Kos dan rumah petak",
+              "d": "Minta persetujuan pemilik. Satu paket bisa dipakai bersama selama jumlah perangkat masih dalam batas paket."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Glodok, Mangga Besar, atau Pinangsia?",
+              "Bisa dicek. Ketersediaan berbeda di tiap gang dan bangunan, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Saya punya toko atau ruko di Taman Sari. Bisa pasang untuk usaha?",
+              "Ruko dan toko bisa diajukan selama pemilik bangunan mengizinkan. Untuk kebutuhan usaha yang lebih besar, tanyakan paket 300 Mbps hingga 1 Gbps atau XL SATU BIZ."
+            ],
+            [
+              "Bangunan padat dan gang sempit, apa FWA 5G jadi solusi?",
+              "Bisa, selama sinyal 5G di lokasimu memadai. FWA tidak perlu tarik kabel ke dalam gang, jadi sering lebih cepat terpasang."
+            ],
+            [
+              "Berapa lama pemasangan di Taman Sari?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Taman Sari, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Tambora": {
+          "slug": "tambora",
+          "about": [
+            "Kecamatan Tambora di Jakarta Barat terdiri dari sebelas kelurahan: Angke, Duri Selatan, Duri Utara, Jembatan Besi, Jembatan Lima, Kali Anyar, Krendang, Pekojan, Roa Malaka, Tambora, dan Tanah Sereal. Tambora dikenal sebagai salah satu kecamatan dengan permukiman paling padat di Jakarta, dengan rumah rapat, gang kecil, kos, rumah petak, dan ruko kecil.",
+            "Di permukiman sepadat ini, jalur kabel sering terbatas oleh gang sempit dan bangunan yang berhimpitan. Karena itu pengecekan dilakukan per alamat: kalau jalur Fiber memungkinkan, kami tawarkan Fiber. Kalau tidak, paket FWA 5G dengan router WiFi 6 bisa jadi alternatif tanpa tarik kabel, selama sinyal 5G di rumahmu memadai.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp tanpa form, dan sebutkan patokan seperti nama gang atau warung terdekat agar pengecekan lebih cepat."
+          ],
+          "tips": [
+            {
+              "t": "Gang sempit dan rumah rapat (Jembatan Besi, Duri Utara, Tanah Sereal)",
+              "d": "Sebutkan nama gang, RT/RW, atau patokan terdekat. FWA 5G sering lebih cepat terpasang karena tidak perlu tarik kabel ke dalam gang."
+            },
+            {
+              "t": "Rumah petak dan kos (Krendang, Kali Anyar, Roa Malaka)",
+              "d": "Minta izin pemilik bangunan sebelum daftar. Satu paket bisa dipakai bersama penghuni selama jumlah perangkat masih dalam batas paket."
+            },
+            {
+              "t": "Ruko dan usaha kecil (Pekojan, Angke)",
+              "d": "Pastikan pemilik bangunan mengizinkan pemasangan. Untuk beberapa perangkat usaha, pilih paket 250 Mbps ke atas."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Jembatan Besi, Duri Utara, atau Krendang?",
+              "Bisa dicek. Ketersediaan berbeda di tiap gang, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Rumah saya di gang sempit di Tambora. Lebih cocok Fiber atau FWA 5G?",
+              "Tergantung hasil cek alamat. Bila jalur kabel sulit, FWA 5G bisa jadi pilihan karena tidak perlu tarik kabel ke dalam gang, selama sinyal 5G di lokasimu memadai."
+            ],
+            [
+              "Saya ngekos atau tinggal di rumah petak di Tambora. Perlu izin pemilik?",
+              "Perlu. Pemasangan melibatkan perangkat di bangunan, jadi minta persetujuan pemilik atau pengelola terlebih dahulu."
+            ],
+            [
+              "Berapa lama pemasangan di Tambora?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Tambora, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Kebon Jeruk": {
+          "slug": "kebon-jeruk",
+          "about": [
+            "Kecamatan Kebon Jeruk di Jakarta Barat terdiri dari tujuh kelurahan: Duri Kepa, Kebon Jeruk, Kedoya Selatan, Kedoya Utara, Kelapa Dua, Sukabumi Selatan, dan Sukabumi Utara. Wilayahnya berisi perumahan dan cluster, kompleks di sekitar Kedoya, kos pekerja dan mahasiswa, serta ruko di sepanjang jalan-jalan utama.",
+            "Banyak keluarga di sini menggunakan internet untuk kerja dari rumah, belajar online, dan streaming secara bersamaan. Untuk kebutuhan seperti itu, paket 100 Mbps biasanya cukup untuk 4-6 perangkat, sedangkan rumah dengan banyak perangkat atau CCTV sebaiknya mulai dari 250-300 Mbps.",
+            "Jaringan dicek per alamat. Kalau Fiber tersedia di perumahanmu, kami tawarkan Fiber. Kalau belum, FWA 5G dengan router WiFi 6 bisa jadi alternatif tanpa tarik kabel. Kirim alamat atau titik lokasi lewat WhatsApp tanpa form."
+          ],
+          "tips": [
+            {
+              "t": "Perumahan dan cluster (Kedoya, Kelapa Dua, Duri Kepa)",
+              "d": "Sebutkan nama perumahan, blok, dan nomor rumah. Sebagian cluster punya aturan pengelola untuk instalasi, jadi tanyakan dulu ke pengelola."
+            },
+            {
+              "t": "Kerja dari rumah dan belajar online",
+              "d": "Untuk video call, upload file, dan streaming bersamaan, pilih paket 100 Mbps ke atas. Rumah dengan banyak perangkat sebaiknya mulai 250 Mbps."
+            },
+            {
+              "t": "Kos dan ruko (Sukabumi, Kebon Jeruk)",
+              "d": "Minta izin pemilik bangunan. Untuk kos dengan banyak penghuni, sesuaikan paket dengan jumlah perangkat."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Kedoya, Kelapa Dua, atau Duri Kepa?",
+              "Bisa dicek. Ketersediaan mengikuti alamat, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Bisa pasang di perumahan atau cluster di Kebon Jeruk?",
+              "Bisa dicek. Sebagian cluster punya aturan pengelola untuk instalasi, jadi sebutkan nama perumahan dan blok saat menghubungi kami."
+            ],
+            [
+              "Berapa Mbps yang cukup untuk keluarga di Kebon Jeruk?",
+              "Untuk 4-6 perangkat dengan streaming dan belajar online, paket 100 Mbps biasanya cukup. Untuk kerja dari rumah, CCTV, atau banyak perangkat, mulai dari 250-300 Mbps."
+            ],
+            [
+              "Berapa lama pemasangan di Kebon Jeruk?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Kebon Jeruk, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Kalideres": {
+          "slug": "kalideres",
+          "about": [
+            "Kecamatan Kalideres di Jakarta Barat terdiri dari lima kelurahan: Kalideres, Kamal, Pegadungan, Semanan, dan Tegal Alur. Letaknya di sisi barat Jakarta, dekat perbatasan Tangerang, dengan campuran perumahan, permukiman kampung, kos pekerja, pergudangan, dan ruko di sekitar Jalan Daan Mogot.",
+            "Karena wilayahnya luas dan kepadatan tiap area berbeda, ketersediaan jaringan juga bervariasi. Di perumahan yang tertata, jalur Fiber lebih mungkin tersedia. Di area kampung atau lokasi yang jalurnya sulit, FWA 5G dengan router WiFi 6 bisa jadi alternatif tanpa tarik kabel, selama sinyal 5G di lokasimu memadai.",
+            "Kirim alamat atau titik lokasi lewat WhatsApp tanpa form. Kami cek jaringan di alamatmu, lalu kabari paket yang tersedia dan jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Perumahan dan kompleks (Kalideres, Pegadungan, Tegal Alur)",
+              "d": "Sebutkan nama perumahan, blok, dan nomor rumah. Tanyakan dulu ke pengelola bila ada aturan instalasi."
+            },
+            {
+              "t": "Kos pekerja dan permukiman kampung (Semanan, Kamal)",
+              "d": "Minta persetujuan pemilik kos. Sebutkan patokan terdekat seperti nama jalan atau warung supaya pengecekan lebih akurat."
+            },
+            {
+              "t": "Ruko dan usaha di sekitar Daan Mogot",
+              "d": "Pastikan pemilik bangunan mengizinkan pemasangan. Untuk usaha dengan banyak perangkat, tanyakan paket 300 Mbps ke atas."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Pegadungan, Semanan, atau Tegal Alur?",
+              "Bisa dicek. Ketersediaan berbeda di tiap area, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Mana yang lebih cocok di Kalideres, Fiber atau FWA 5G?",
+              "Tergantung hasil cek alamat. Fiber cocok untuk koneksi kabel yang stabil. FWA 5G cocok kalau ingin cepat terpasang tanpa tarik kabel dan sinyal 5G di lokasimu mendukung."
+            ],
+            [
+              "Saya tinggal di perumahan di Kalideres. Bisa pasang?",
+              "Bisa diajukan. Sebutkan nama perumahan dan blok karena sebagian cluster punya aturan pengelola untuk instalasi."
+            ],
+            [
+              "Berapa lama pemasangan di Kalideres?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Kalideres, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Palmerah": {
+          "slug": "palmerah",
+          "about": [
+            "Kecamatan Palmerah di Jakarta Barat terdiri dari enam kelurahan: Jati Pulo, Kemanggisan, Kota Bambu Selatan, Kota Bambu Utara, Palmerah, dan Slipi. Kawasannya padat dan hidup: permukiman rapat, kos mahasiswa dan pekerja di sekitar Kemanggisan, serta perkantoran dan ruko di sepanjang Jalan S. Parman dan Slipi.",
+            "Di permukiman padat seperti Kota Bambu dan Jati Pulo, jalur kabel kadang sulit karena gang sempit. Karena itu pengecekan dilakukan per alamat: kalau jalur Fiber memungkinkan, kami tawarkan Fiber. Kalau tidak, paket FWA 5G bisa jadi alternatif tanpa tarik kabel panjang, selama sinyal 5G di rumahmu memadai.",
+            "Kamu cukup kirim alamat atau titik lokasi lewat WhatsApp, tanpa mengisi form. Kami kabari paket yang tersedia dan jadwal pemasangannya."
+          ],
+          "tips": [
+            {
+              "t": "Kos mahasiswa dan pekerja (Kemanggisan, Slipi)",
+              "d": "Minta persetujuan pemilik kos lebih dulu. Pilih paket sesuai jumlah perangkat penghuni, mulai 100 Mbps untuk beberapa orang."
+            },
+            {
+              "t": "Rumah di gang sempit (Kota Bambu, Jati Pulo)",
+              "d": "Sebutkan nama gang atau warung terdekat supaya pengecekan lebih akurat. FWA 5G sering lebih cepat terpasang karena tidak perlu tarik kabel panjang."
+            },
+            {
+              "t": "Ruko dan kantor kecil (Slipi, Palmerah)",
+              "d": "Pastikan pemilik atau pengelola bangunan mengizinkan pemasangan. Untuk gedung perkantoran bertingkat, tanyakan dulu ke pengelola gedung."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Slipi, Kemanggisan, atau Kota Bambu?",
+              "Bisa dicek. Ketersediaan berbeda di tiap gang, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Saya ngekos di Kemanggisan. Perlu izin pemilik?",
+              "Perlu. Pemasangan melibatkan perangkat dan kabel di bangunan, jadi minta persetujuan pemilik atau pengelola kos dulu."
+            ],
+            [
+              "Rumah saya di gang sempit di Kota Bambu. Lebih cocok Fiber atau FWA 5G?",
+              "Tergantung hasil cek alamat. Bila jalur kabel sulit, FWA 5G bisa jadi pilihan karena tidak perlu tarik kabel ke dalam gang, selama sinyal 5G di lokasimu memadai."
+            ],
+            [
+              "Berapa lama pemasangan di Palmerah?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Palmerah, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        },
+        "Kembangan": {
+          "slug": "kembangan",
+          "about": [
+            "Kecamatan Kembangan di Jakarta Barat terdiri dari enam kelurahan: Joglo, Kembangan Selatan, Kembangan Utara, Meruya Selatan, Meruya Utara, dan Srengseng. Kawasannya berkembang pesat dengan banyak perumahan dan cluster, termasuk area Puri Indah, kampus di sekitar Meruya, serta kos mahasiswa dan pekerja.",
+            "Keluarga di perumahan sering butuh WiFi untuk banyak perangkat sekaligus: kerja dari rumah, sekolah online, smart TV, dan CCTV. Paket 100 Mbps biasanya cukup untuk 4-6 perangkat, sedangkan rumah dengan banyak perangkat sebaiknya mulai dari 250-300 Mbps.",
+            "Ketersediaan dicek per alamat. Kalau Fiber tersedia di perumahanmu, kami tawarkan Fiber. Kalau belum, FWA 5G dengan router WiFi 6 bisa jadi alternatif tanpa tarik kabel. Kirim alamat atau titik lokasi lewat WhatsApp tanpa form."
+          ],
+          "tips": [
+            {
+              "t": "Perumahan dan cluster (Puri Indah, Joglo, Srengseng)",
+              "d": "Sebutkan nama perumahan, blok, dan nomor rumah. Sebagian cluster punya aturan pengelola untuk instalasi, jadi tanyakan dulu ke pengelola."
+            },
+            {
+              "t": "Kos mahasiswa di sekitar Meruya",
+              "d": "Minta persetujuan pemilik kos. Satu paket bisa dipakai bersama penghuni selama jumlah perangkat masih dalam batas paket yang dipilih."
+            },
+            {
+              "t": "Rumah dengan banyak perangkat dan CCTV",
+              "d": "Pilih paket 250-300 Mbps ke atas supaya streaming, video call, dan CCTV berjalan bersamaan tanpa lemot."
+            }
+          ],
+          "faq": [
+            [
+              "Apakah XL Home bisa dipasang di Joglo, Srengseng, atau Meruya?",
+              "Bisa dicek. Ketersediaan mengikuti alamat, jadi kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kami pastikan apakah Fiber atau FWA 5G yang tersedia."
+            ],
+            [
+              "Bisa pasang di perumahan atau cluster di Kembangan?",
+              "Bisa dicek. Sebagian cluster punya aturan pengelola untuk instalasi, jadi sebutkan nama perumahan dan blok saat menghubungi kami."
+            ],
+            [
+              "Berapa Mbps yang cukup untuk keluarga di Kembangan?",
+              "Untuk 4-6 perangkat dengan streaming dan belajar online, paket 100 Mbps biasanya cukup. Untuk kerja dari rumah, CCTV, atau banyak perangkat, mulai dari 250-300 Mbps."
+            ],
+            [
+              "Berapa lama pemasangan di Kembangan?",
+              "FWA 5G bisa terpasang sehari setelah pendaftaran bila jaringan dan jadwal teknisi tersedia. Fiber menunggu konfirmasi coverage dan jadwal teknisi di alamatmu."
+            ],
+            [
+              "Berapa harga paket di Kembangan, dan apakah sudah termasuk PPN?",
+              "Paket mulai {{minPrice}} per bulan. Harga di halaman ini belum termasuk PPN dan promo bisa berubah, jadi konfirmasi dulu lewat WhatsApp."
+            ]
+          ],
+          "lastmod": "2026-12-04"
+        }
+      }
     },
     {
       "slug": "jakarta-selatan",

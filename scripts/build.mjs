@@ -200,10 +200,13 @@ const waLink = (text) => `https://wa.me/${cfg.wa}?text=${encodeURIComponent(text
 const minPriceNum = Math.min(...areaData.packages.map((k) => k.price));
 function kecMeta(a, kec, kd) {
   const list = a.kelurahan[kec];
-  const sample = list.slice(0, 3).join(', ') + (list.length > 3 ? ', dll' : '');
+  // meta description dijaga <= 155 karakter supaya tidak terpotong di Google: kurangi contoh kelurahan bila kepanjangan
+  const mk = (n) => `Pasang WiFi XL Home (XL SATU) di Kecamatan ${kec}, ${a.name}: ${list.slice(0, n).join(', ')}${list.length > n ? ', dll' : ''}. Mulai Rp${minPriceNum / 1000}rb/bln. Cek coverage gratis.`;
+  let n = Math.min(3, list.length), desc = mk(n);
+  while (desc.length > 155 && n > 1) desc = mk(--n);
   return {
     title: `Pasang WiFi XL Home ${kec}, ${a.name} | XL SATU`,
-    desc: `Pasang WiFi XL Home (XL SATU) di Kecamatan ${kec}, ${a.name}: ${sample}. Mulai Rp${minPriceNum / 1000}rb/bln. Cek coverage gratis.`,
+    desc,
     h1: `Pasang WiFi XL Home (XL SATU) di Kecamatan ${kec}, ${a.name}`,
     about: kd.about,
     faq: kd.faq.map(([q, ans]) => [q, ans.replace(/\{\{minPrice\}\}/g, rp(minPriceNum))]),
@@ -262,6 +265,8 @@ function renderArea(a, kecKey = null) {
         hasOfferCatalog: { '@type': 'OfferCatalog', name: `Paket Internet Rumah XL SATU ${label}`, itemListElement: areaData.packages.map((k) => ({
           '@type': 'Offer', name: `${k.name} ${k.speed}`, description: k.schemaDesc, price: String(k.price), priceCurrency: 'IDR', url: `${url}#paket`,
           priceSpecification: { '@type': 'UnitPriceSpecification', price: String(k.price), priceCurrency: 'IDR', unitCode: 'MON', valueAddedTaxIncluded: false } })) } },
+      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: meta.title, description: meta.desc, inLanguage: 'id-ID',
+        dateModified: (kd && kd.lastmod) || a.lastmod || today, about: { '@id': `${url}#service` } },
       { '@type': 'FAQPage', mainEntity: faqLd }
     ]
   };
@@ -309,7 +314,7 @@ function renderArea(a, kecKey = null) {
   const tipsHtml = kd ? `<div class="kec-tips"><h3>Tips pasang internet rumah di ${esc(label)}</h3><ul>${kd.tips.map((t) => `<li><strong>${esc(t.t)}</strong><span>${esc(t.d)}</span></li>`).join('')}</ul></div>` : '';
   const otherKec = kd ? Object.entries(a.kecamatan).filter(([k]) => k !== kecKey) : [];
   const moreLinks = kd
-    ? ` Lihat juga halaman <a href="${a.slug}.html">pasang WiFi XL Home di ${esc(a.name)}</a>${otherKec.length ? `, atau kecamatan lain: ${otherKec.map(([k, v]) => `<a href="${a.slug}-${v.slug}.html">${esc(k)}</a>`).join(', ')}` : ''}.`
+    ? ` Lihat juga halaman <a href="${a.slug}.html">pasang WiFi XL Home di ${esc(a.name)}</a>${otherKec.length ? `, atau kecamatan lain: ${otherKec.map(([k, v]) => `<a href="${a.slug}-${v.slug}.html">WiFi XL Home ${esc(k)}</a>`).join(', ')}` : ''}.`
     : (siblings.length ? ` Tinggal di area lain? Lihat juga ${siblings.map((s) => `<a href="${s.slug}.html">pasang WiFi XL Home di ${esc(s.name)}</a>`).join(', ')}.` : '');
   const covSection = `<!-- CAKUPAN KELURAHAN -->
   <div class="section cov" id="coverage">
